@@ -2,34 +2,34 @@ proxies:
   - alpn:
       - http/1.1
     client-fingerprint: unsafe
-    encryption: mlkem768x25519plus.native.0rtt.7d_hUKV43gN9qM8azoI7N50xyIvRS3G4eWsSeG2sqWQ
+    encryption: mlkem768x25519plus.native.0rtt.9DC0QHo-e1PHM3Gnurp1lAjJs3J01OwjAm3vsu_xySc
     flow: xtls-rprx-vision
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US357|3.3MB/s|DNSOK|GPT⁺-US"
+    name: "\U0001F1F8\U0001F1EA | @WhiteDNS | SE15|6.4MB/s|DNSOK|GPT⁺-SE"
     network: ws
     port: 443
     server: perplexity.ai
     tls: true
     type: vless
     udp: true
-    uuid: f547582e-87cd-4a50-8f1b-26ef54c50616
+    uuid: fba03168-5ee6-4880-99ac-18af4d139717
     ws-opts:
       headers:
-        Host: b.tmesubgift.cyou
+        Host: d.tmesubgift.cyou
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/68.0.3440.106 Safari/537.36
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/47.0.2526.106 Safari/537.36
       path: /t.me-SubGift
     xudp: true
-    servername: b.tmesubgift.cyou
+    servername: d.tmesubgift.cyou
   - alpn:
       - ''
-    alterId: 0
+    alterId: '0'
     cipher: auto
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG142|2.6MB/s|DNSOK|GPT⁺-SG"
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG149|4.5MB/s|DNSOK|GPT⁺-SG"
     network: ws
     port: 443
     server: sg-vm.5577472.xyz
-    skip-cert-verify: true
+    skip-cert-verify: false
     tls: true
     type: vmess
     udp: true
@@ -38,7 +38,39 @@ proxies:
       headers:
         Host: sg-vm.5577472.xyz
       path: /vmess-argo
+    xudp: true
     servername: sg-vm.5577472.xyz
+  - alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    name: "\U0001F1F2\U0001F1E9 | @WhiteDNS | MD2|4.2MB/s|DNSOK|GPT⁺-MD"
+    network: ws
+    password: 963A4918-A630-29DA-A873-093CDF8AD784
+    port: 443
+    server: dry-snowflake-b29f.vpnetwork3567.workers.dev
+    skip-cert-verify: false
+    sni: dry-snowflake-b29f.vpnetwork3567.workers.dev
+    type: trojan
+    udp: true
+    ws-opts:
+      headers:
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/57.0.2987.133 Safari/537.36
+      path: /
+  - cipher: chacha20-ietf-poly1305
+    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN36|1.1MB/s|DNSOK|GPT⁺-IN"
+    password: 806a291d6fa98489025802ae1285df63811ed499011dcf35
+    plugin: v2ray-plugin
+    plugin-opts:
+      host: india.astroapps.io
+      mode: websocket
+      path: /d282ea66de9394f68a3e792e
+      tls: true
+    port: 443
+    server: india.astroapps.io
+    type: ss
+    udp: true
 dns:
   enable: true
   prefer-h3: false
