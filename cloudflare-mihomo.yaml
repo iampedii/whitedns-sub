@@ -1,6 +1,25 @@
 proxies:
+  - alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    name: "\U0001F1F2\U0001F1E9 | @WhiteDNS | MD2|6.5MB/s|DNSOK|GPT⁺-MD"
+    network: ws
+    password: 963A4918-A630-29DA-A873-093CDF8AD784
+    port: 443
+    server: dry-snowflake-b29f.vpnetwork3567.workers.dev
+    skip-cert-verify: false
+    sni: dry-snowflake-b29f.vpnetwork3567.workers.dev
+    type: trojan
+    udp: true
+    ws-opts:
+      headers:
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 7.0; Moto C Build/NRD90M.059)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
+          Safari/537.36
+      path: /
   - cipher: chacha20-ietf-poly1305
-    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN23|3.9MB/s|DNSOK|GPT⁺-IN"
+    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN19|4.6MB/s|DNSOK|GPT⁺-IN"
     password: 806a291d6fa98489025802ae1285df63811ed499011dcf35
     plugin: v2ray-plugin
     plugin-opts:
