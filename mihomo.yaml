@@ -1,46 +1,136 @@
 proxies:
-  - cipher: aes-256-gcm
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT266|54.9MB/s|DNSOK|GPT⁺-IT"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.63
-    type: ss
-    udp: true
-  - name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE338|30.2MB/s|DNSOK|GPT⁺-DE"
-    password: ''
-    port: 9002
-    server: 158.173.154.1
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL248|29.3MB/s|DNSOK|GPT⁺-NL"
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR69|30.6MB/s|DNSOK|GPT⁺-FR"
     network: tcp
-    port: 23576
+    port: 443
     reality-opts:
-      public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-      short-id: '01'
-    server: 51.158.206.34
+      public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+      short-id: "ee91aef543760cea"
+    server: 194.122.84.180
     tls: true
     type: vless
     udp: true
-    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
     xudp: true
-    servername: fuck.rkn
-  - name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE339|28.9MB/s|DNSOK|GPT⁺-DE"
-    password: None
+    servername: fr3.starmy.store
+  - name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE243|30.3MB/s|DNSOK|GPT⁺-DE"
+    network: tcp
+    port: 49313
+    server: 159.195.207.238
+    type: vless
+    udp: true
+    uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+    xudp: true
+    servername: 159.195.207.238
+  - cipher: aes-256-gcm
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR70|29.7MB/s|DNSOK|GPT⁺-FR"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 79.137.99.183
+    type: ss
+    udp: true
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL260|27.6MB/s|DNSOK|GPT⁺-NL"
+    network: tcp
     port: 443
-    server: 149.36.50.1
+    reality-opts:
+      public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+      short-id: "76fcb5564b425e62"
+    server: nl2.nfnpx.online
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+    xudp: true
+    servername: nl2.nfnpx.online
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR71|26.9MB/s|DNSOK|GPT⁺-FR"
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+      short-id: "ee91aef543760cea"
+    server: fr3.starmy.store
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+    xudp: true
+    servername: fr3.starmy.store
+  - name: "\U0001F1E8\U0001F1FF | @WhiteDNS | CZ7|25.6MB/s|DNSOK|GPT⁺-CZ"
+    password: None
+    port: 9443
+    server: 152.233.16.174
     skip-cert-verify: true
     tls: true
     type: http
     username: ''
   - alterId: '0'
     cipher: auto
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR83|28.4MB/s|DNSOK|GPT⁺-FR"
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR72|25.3MB/s|DNSOK|GPT⁺-FR"
+    network: tcp
+    port: 1270
+    server: 79.137.99.183
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    servername: xmfhlpy.com
+  - alterId: '0'
+    cipher: auto
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR73|25.3MB/s|DNSOK|GPT⁺-FR"
+    network: tcp
+    port: 1270
+    server: 162.19.82.57
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    servername: xmfhlpy.com
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR74|24.0MB/s|DNSOK|GPT⁺-FR"
+    network: raw
+    port: 23576
+    reality-opts:
+      public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+      short-id: '01'
+    server: 62.210.91.10
+    tls: true
+    type: vless
+    udp: true
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    xudp: true
+    servername: fuck.rkn
+  - name: "\U0001F1E6\U0001F1F1 | @WhiteDNS | AL3|23.4MB/s|DNSOK|GPT⁺-AL"
+    password: ''
+    port: 443
+    server: 87.120.103.242
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL261|23.1MB/s|DNSOK|GPT⁺-NL"
+    password: ''
+    port: 9443
+    server: 149.36.51.161
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - alterId: '0'
+    cipher: auto
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR75|21.2MB/s|DNSOK|GPT⁺-FR"
     network: tcp
     port: 1270
     server: 46.105.222.156
@@ -51,12 +141,20 @@ proxies:
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     xudp: true
     servername: xmfhlpy.com
+  - name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG16|20.7MB/s|DNSOK|GPT⁺-BG"
+    password: ''
+    port: 443
+    server: 109.204.88.17
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
   - alterId: '0'
     cipher: auto
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR84|27.9MB/s|DNSOK|GPT⁺-FR"
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL262|18.8MB/s|DNSOK|GPT⁺-NL"
     network: tcp
     port: 1270
-    server: 46.105.222.155
+    server: 209.38.42.238
     skip-cert-verify: false
     tls: true
     type: vmess
@@ -64,12 +162,235 @@ proxies:
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     xudp: true
     servername: xmfhlpy.com
+  - client-fingerprint: edge
+    encryption: none
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE244|17.4MB/s|DNSOK|GPT⁺-DE"
+    network: ws
+    port: 2083
+    server: 104.17.145.43
+    tls: true
+    type: vless
+    udp: true
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    ws-opts:
+      headers:
+        Host: site.check-looks.space
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/65.0.3325.181 Safari/537.36
+      path: /
+    xudp: true
+    servername: site.check-looks.space
+  - name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB84|15.1MB/s|DNSOK|GPT⁺-GB"
+    network: tcp
+    port: 4443
+    server: 57.129.131.200
+    type: vless
+    udp: true
+    uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+    xudp: true
+    servername: 57.129.131.200
+  - name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE245|13.4MB/s|DNSOK|GPT⁺-DE"
+    password: None
+    port: 443
+    server: 149.36.50.1
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - cipher: aes-256-gcm
+    name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB85|11.8MB/s|DNSOK|GPT⁺-GB"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 198.244.201.129
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB86|10.0MB/s|DNSOK|GPT⁺-GB"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: leviko-gb5120.shopingggg.ir
+    type: ss
+    udp: true
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL263|8.4MB/s|DNSOK|GPT⁺-NL"
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+      short-id: "76fcb5564b425e62"
+    server: 216.57.105.110
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+    xudp: true
+    servername: nl2.nfnpx.online
+  - name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE246|8.2MB/s|DNSOK|GPT⁺-DE"
+    network: tcp
+    port: 49313
+    server: 159.195.207.238
+    type: vless
+    udp: true
+    uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+    xudp: true
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL264|8.2MB/s|DNSOK|GPT⁺-NL"
+    network: raw
+    port: 443
+    reality-opts:
+      public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+      short-id: "76fcb5564b425e62"
+    server: nl2.nfnpx.online
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+    xudp: true
+    servername: nl2.nfnpx.online
+  - name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL265|8.0MB/s|DNSOK|GPT⁺-NL"
+    password: ''
+    port: 443
+    server: 149.36.51.129
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    fingerprint: 67fa1e374feaeb232157317d6ace682475cb1a826e0cf8657151a254681aed62
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL266|8.0MB/s|DNSOK|GPT⁺-NL"
+    network: xhttp
+    port: 443
+    server: 94.241.172.107
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    xhttp-opts:
+      mode: packet-up
+      path: /assets/nl02/
+    xudp: true
+    servername: 94.241.172.107
+  - name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE247|8.0MB/s|DNSOK|GPT⁺-DE"
+    password: None
+    port: 9002
+    server: 158.173.154.4
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - client-fingerprint: chrome
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR76|7.8MB/s|DNSOK|GPT⁺-FR"
+    network: ws
+    port: 443
+    server: data.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/46.0.2490.80 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: data.plumstatic.com
+  - alpn:
+      - h2
+    client-fingerprint: chrome
+    name: "\U0001F1EB\U0001F1EE | @WhiteDNS | FI42|7.7MB/s|DNSOK|GPT⁺-FI"
+    network: xhttp
+    port: 443
+    server: pics.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    xhttp-opts:
+      host: pics.plumstatic.com
+      mode: auto
+      path: /xh
+    xudp: true
+    servername: pics.plumstatic.com
+  - client-fingerprint: chrome
+    name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG17|7.7MB/s|DNSOK|GPT⁺-BG"
+    network: ws
+    port: 443
+    server: mirror.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/57.0.2987.133 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: mirror.plumstatic.com
+  - encryption: none
+    name: "\U0001F1EB\U0001F1EE | @WhiteDNS | FI43|7.7MB/s|DNSOK|GPT⁺-FI"
+    network: ws
+    port: 80
+    server: 104.21.57.43
+    type: vless
+    udp: true
+    uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
+    ws-opts:
+      headers:
+        Host: fi-edge-1.vn-3465d4b6.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/57.0.2987.133 Safari/537.36
+      path: /ws
+    xudp: true
   - alterId: '0'
     cipher: auto
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR85|27.4MB/s|DNSOK|GPT⁺-FR"
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL267|7.5MB/s|DNSOK|GPT⁺-NL"
+    network: raw
+    port: 1270
+    server: 188.166.81.135
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    servername: xmfhlpy.com
+  - client-fingerprint: chrome
+    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT65|7.5MB/s|DNSOK|GPT⁺-IT"
+    network: ws
+    port: 443
+    server: audio.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/54.0.2840.71 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: audio.plumstatic.com
+  - alterId: '0'
+    cipher: auto
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR77|7.5MB/s|DNSOK|GPT⁺-FR"
     network: tcp
     port: 1270
-    server: 46.105.222.153
+    server: 91.134.35.72
     skip-cert-verify: false
     tls: true
     type: vmess
@@ -79,7 +400,23 @@ proxies:
     servername: xmfhlpy.com
   - client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR86|26.9MB/s|DNSOK|GPT⁺-FR"
+    flow: xtls-rprx-vision
+    name: "\U0001F1F3\U0001F1F4 | @WhiteDNS | NO5|7.4MB/s|DNSOK|GPT⁺-NO"
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+      short-id: "e956f10dc81ca4e0"
+    server: 91.217.206.61
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+    xudp: true
+    servername: no2.starmy.store
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR78|7.4MB/s|DNSOK|GPT⁺-FR"
     network: xhttp
     port: 32202
     reality-opts:
@@ -95,49 +432,24 @@ proxies:
       path: /G3EEoH63
     xudp: true
     servername: www.amazon.com
-  - alterId: '0'
-    cipher: auto
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR87|26.8MB/s|DNSOK|GPT⁺-FR"
-    network: tcp
-    port: 1270
-    server: 162.19.82.57
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
   - cipher: aes-256-gcm
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR88|26.4MB/s|DNSOK|GPT⁺-FR"
+    name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB87|7.1MB/s|DNSOK|GPT⁺-GB"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
-    server: 79.137.99.183
+    server: 198.244.202.215
     type: ss
     udp: true
-  - cipher: aes-256-gcm
-    name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB99|26.2MB/s|DNSOK|GPT⁺-GB"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 198.244.201.129
-    type: ss
-    udp: true
-  - alterId: '0'
-    cipher: auto
-    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL249|26.2MB/s|DNSOK|GPT⁺-NL"
-    network: tcp
-    port: 1270
-    server: 188.166.81.135
-    skip-cert-verify: false
+  - name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE2|7.1MB/s|DNSOK|GPT⁺-BE"
+    password: ''
+    port: 443
+    server: 146.70.123.98
+    skip-cert-verify: true
     tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
+    type: http
+    username: ''
   - alterId: '0'
     cipher: auto
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR89|25.1MB/s|DNSOK|GPT⁺-FR"
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR79|7.0MB/s|DNSOK|GPT⁺-FR"
     network: tcp
     port: 1270
     server: 46.105.222.157
@@ -150,159 +462,10 @@ proxies:
     servername: xmfhlpy.com
   - alterId: '0'
     cipher: auto
-    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL250|24.8MB/s|DNSOK|GPT⁺-NL"
-    network: raw
-    port: 1270
-    server: 188.166.81.135
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
-  - name: "\U0001F1E6\U0001F1F1 | @WhiteDNS | AL7|24.8MB/s|DNSOK|GPT⁺-AL"
-    password: ''
-    port: 443
-    server: 87.120.103.242
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL251|24.4MB/s|DNSOK|GPT⁺-NL"
-    password: ''
-    port: 443
-    server: 149.36.51.129
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL252|24.4MB/s|DNSOK|GPT⁺-NL"
-    password: None
-    port: 9002
-    server: 84.17.47.123
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR90|23.4MB/s|DNSOK|GPT⁺-FR"
-    network: ws
-    port: 443
-    server: pub.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/51.0.2704.106 Safari/537.36
-      path: /ws
-    xudp: true
-    servername: pub.plumstatic.com
-  - name: "\U0001F1E8\U0001F1FF | @WhiteDNS | CZ5|21.3MB/s|DNSOK|GPT⁺-CZ"
-    password: None
-    port: 9443
-    server: 152.233.16.174
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE340|20.6MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 104.24.9.103
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/66.0.3359.139 Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
-  - client-fingerprint: edge
-    flow: xtls-rprx-vision
-    name: "\U0001F1F3\U0001F1F4 | @WhiteDNS | NO3|20.4MB/s|DNSOK|GPT⁺-NO"
-    network: raw
-    port: 8443
-    reality-opts:
-      public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
-      short-id: "80658c8c412c90a1"
-    server: 185.181.61.35
-    tls: true
-    type: vless
-    udp: true
-    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-    xudp: true
-    servername: no1.nfnpx.online
-  - name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG19|20.3MB/s|DNSOK|GPT⁺-BG"
-    password: ''
-    port: 443
-    server: 109.204.88.17
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB100|20.0MB/s|DNSOK|GPT⁺-GB"
-    password: ''
-    port: 443
-    server: 212.102.63.31
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - cipher: aes-256-gcm
-    name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB101|19.2MB/s|DNSOK|GPT⁺-GB"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 198.244.202.215
-    type: ss
-    udp: true
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR91|19.1MB/s|DNSOK|GPT⁺-FR"
-    obfs: ''
-    obfs-password: ''
-    password: dongtaiwang.com
-    port: 22000
-    server: 62.210.124.146
-    skip-cert-verify: true
-    sni: www.microsoft.com
-    type: hysteria2
-    up: ''
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE3|18.1MB/s|DNSOK|GPT⁺-DE"
-    network: xhttp
-    port: 443
-    server: render.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: ecffe5b3-14b2-4ecf-9fb5-98b9de1bcffd
-    xhttp-opts:
-      host: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
-      mode: stream-one
-      path: /
-    xudp: true
-    servername: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
-  - alterId: '0'
-    cipher: auto
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR92|18.1MB/s|DNSOK|GPT⁺-FR"
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR80|7.0MB/s|DNSOK|GPT⁺-FR"
     network: tcp
     port: 1270
-    server: 91.134.35.72
+    server: 46.105.222.155
     skip-cert-verify: false
     tls: true
     type: vmess
@@ -310,7 +473,21 @@ proxies:
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     xudp: true
     servername: xmfhlpy.com
-  - name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB102|17.5MB/s|DNSOK|GPT⁺-GB"
+  - alterId: '0'
+    cipher: auto
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR81|6.9MB/s|DNSOK|GPT⁺-FR"
+    network: tcp
+    port: 1270
+    server: 46.105.222.153
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    servername: xmfhlpy.com
+  - encryption: none
+    name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB88|6.8MB/s|DNSOK|GPT⁺-GB"
     network: tcp
     port: 4443
     server: 57.129.131.200
@@ -318,269 +495,58 @@ proxies:
     udp: true
     uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
     xudp: true
-    servername: 57.129.131.200
-  - client-fingerprint: chrome
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT267|17.4MB/s|DNSOK|GPT⁺-DE"
-    network: ws
+  - name: "\U0001F1EC\U0001F1F7 | @WhiteDNS | GR2|6.6MB/s|DNSOK|GPT⁺-GR"
+    password: ''
     port: 443
-    server: 104.21.54.6
+    server: 149.22.85.65
+    skip-cert-verify: true
     tls: true
-    type: vless
-    udp: true
-    uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
-    ws-opts:
-      headers:
-        Host: xtdp.akaram-5624-cba.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/49.0.2623.110 Safari/537.36
-      path: /
-    xudp: true
-    servername: xtdp.akaram-5624-cba.workers.dev
-  - cipher: aes-256-gcm
-    name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB103|16.3MB/s|DNSOK|GPT⁺-GB"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: leviko-gb5120.shopingggg.ir
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT268|15.4MB/s|DNSOK|GPT⁺-IT"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.54
-    type: ss
-    udp: true
-  - client-fingerprint: chrome
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT269|15.3MB/s|DNSOK|GPT⁺-DE"
-    network: ws
+    type: http
+    username: ''
+  - name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB89|6.6MB/s|DNSOK|GPT⁺-GB"
+    password: ''
     port: 443
-    server: tether.dev
+    server: 212.102.63.31
+    skip-cert-verify: true
     tls: true
-    type: vless
-    udp: true
-    uuid: dd2525ab-e5b7-58c4-a9b4-511100000000
-    ws-opts:
-      headers:
-        Host: xtdp.akaram-5624-cba.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.31 (KHTML, like
-          Gecko) Chrome/26.0.1410.64 Safari/537.31
-      path: /sync
-    xudp: true
-    servername: xtdp.akaram-5624-cba.workers.dev
-  - client-fingerprint: firefox
+    type: http
+    username: ''
+  - client-fingerprint: chrome
+    encryption: none
     flow: xtls-rprx-vision
-    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL253|15.2MB/s|DNSOK|GPT⁺-NL"
-    network: raw
-    port: 443
+    name: "\U0001F1F3\U0001F1F4 | @WhiteDNS | NO6|6.5MB/s|DNSOK|GPT⁺-NO|(AzadNet.t.me)"
+    network: tcp
+    port: 8443
     reality-opts:
-      public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-      short-id: "76fcb5564b425e62"
-    server: nl2.nfnpx.online
+      public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
+      short-id: "80658c8c412c90a1"
+    server: 185.181.61.35
+    sub_tag: (AzadNet.t.me)
     tls: true
     type: vless
     udp: true
     uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
     xudp: true
-    servername: nl2.nfnpx.online
+    servername: no1.nfnpx.online
   - client-fingerprint: chrome
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT270|13.5MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 443
-    server: 172.67.221.237
-    tls: true
-    type: vless
-    udp: true
-    uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
-    ws-opts:
-      headers:
-        Host: xtdp.akaram-5624-cba.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 4.4.2; SM-G7102 Build/KOT49H)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile
-          Safari/537.36
-      path: /
-    xudp: true
-    servername: xtdp.akaram-5624-cba.workers.dev
-  - name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE4|12.1MB/s|DNSOK|GPT⁺-BE"
-    password: ''
-    port: 443
-    server: 146.70.123.98
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    fingerprint: 67fa1e374feaeb232157317d6ace682475cb1a826e0cf8657151a254681aed62
-    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL254|11.3MB/s|DNSOK|GPT⁺-NL"
-    network: xhttp
-    port: 443
-    server: 94.241.172.107
-    tls: true
-    type: vless
-    udp: true
-    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-    xhttp-opts:
-      mode: packet-up
-      path: /assets/nl02/
-    xudp: true
-    servername: 94.241.172.107
-  - cipher: aes-256-gcm
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT271|10.1MB/s|DNSOK|GPT⁺-IT"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.18
-    type: ss
-    udp: true
-  - client-fingerprint: chrome
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR93|9.9MB/s|DNSOK|GPT⁺-FR"
-    network: ws
-    port: 443
-    server: data.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 7.0; SM-G610F Build/NRD90M)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile
-          Safari/537.36
-      path: /ws
-    xudp: true
-    servername: data.plumstatic.com
-  - client-fingerprint: chrome
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE341|9.3MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 443
-    server: cloudflare.dev
-    tls: true
-    type: vless
-    udp: true
-    uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
-    ws-opts:
-      headers:
-        Host: xtdp.akaram-5624-cba.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 7.0; BLL-L22 Build/HUAWEIBLL-L22)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile
-          Safari/537.36
-      path: /
-    xudp: true
-    servername: xtdp.akaram-5624-cba.workers.dev
-  - name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE342|8.1MB/s|DNSOK|GPT⁺-DE"
-    password: ''
-    port: 9002
-    server: 158.173.154.5
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - client-fingerprint: safari
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE343|7.8MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 443
-    server: d2hplu8rn1zhez.cloudfront.net
-    tls: true
-    type: vless
-    udp: true
-    uuid: f17a82cc-4b2b-49bc-8875-51c43cc49c36
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 5.1; A37f Build/LMY47V) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/43.0.2357.93 Mobile Safari/537.36
-      path: /api/v3/ws/events
-    xudp: true
-    servername: d2hplu8rn1zhez.cloudfront.net
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE344|7.7MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 993
-    server: leviko-de5689.shopingggg.ir
-    tls: true
-    type: vless
-    udp: true
-    uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-    ws-opts:
-      headers:
-        Host: hw8.iranichergh.com.
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.31 (KHTML, like
-          Gecko) Chrome/26.0.1410.64 Safari/537.31
-      path: /
-    xudp: true
-    servername: hw8.iranichergh.com.
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT272|7.6MB/s|DNSOK|GPT⁺-IT"
-    network: ws
-    port: 443
-    server: thumbs.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/58.0.3029.110 Safari/537.36
-      path: /ws
-    xudp: true
-    servername: thumbs.plumstatic.com
-  - alpn:
-      - h2
-    client-fingerprint: chrome
-    name: "\U0001F1EB\U0001F1EE | @WhiteDNS | FI40|7.5MB/s|DNSOK|GPT⁺-FI"
-    network: xhttp
-    port: 443
-    server: pics.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    xhttp-opts:
-      host: pics.plumstatic.com
-      mode: auto
-      path: /xh
-    xudp: true
-    servername: pics.plumstatic.com
-  - client-fingerprint: chrome
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT273|7.4MB/s|DNSOK|GPT⁺-IT"
-    network: ws
-    port: 443
-    server: audio.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/59.0.3071.115 Safari/537.36
-      path: /ws
-    xudp: true
-    servername: audio.plumstatic.com
-  - client-fingerprint: chrome
-    encryption: none
     flow: xtls-rprx-vision
-    name: "\U0001F1F3\U0001F1F4 | @WhiteDNS | NO4|7.3MB/s|DNSOK|GPT⁺-NO"
+    name: "\U0001F1F3\U0001F1F4 | @WhiteDNS | NO7|6.5MB/s|DNSOK|GPT⁺-NO"
     network: tcp
+    port: 443
+    reality-opts:
+      public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+      short-id: "e956f10dc81ca4e0"
+    server: no2.starmy.store
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+    xudp: true
+    servername: no2.starmy.store
+  - client-fingerprint: edge
+    flow: xtls-rprx-vision
+    name: "\U0001F1F3\U0001F1F4 | @WhiteDNS | NO8|6.2MB/s|DNSOK|GPT⁺-NO"
+    network: raw
     port: 8443
     reality-opts:
       public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
@@ -592,62 +558,14 @@ proxies:
     uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
     xudp: true
     servername: no1.nfnpx.online
-  - client-fingerprint: chrome
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE345|7.1MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 443
-    server: cloudflare.dev
-    tls: true
-    type: vless
-    udp: true
-    uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
-    ws-opts:
-      headers:
-        Host: xtdp.akaram-5624-cba.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/65.0.3325.181 Safari/537.36
-      path: /
-    xudp: true
-    servername: xtdp.akaram-5624-cba.workers.dev
-  - client-fingerprint: chrome
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE346|6.7MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 172.64.150.205
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 6.0; vivo 1713 Build/MRA58K)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile
-          Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
-  - alterId: '0'
-    cipher: auto
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR94|6.6MB/s|DNSOK|GPT⁺-FR"
-    network: tcp
-    port: 1270
-    server: 79.137.99.183
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
-  - client-fingerprint: firefox
+  - alpn:
+      - http/1.1
+    client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE347|6.3MB/s|DNSOK|GPT⁺-DE"
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE248|5.9MB/s|DNSOK|GPT⁺-DE"
     network: ws
     port: 993
-    server: 91.107.182.189
+    server: hw8.iranichergh.com
     tls: true
     type: vless
     udp: true
@@ -656,13 +574,13 @@ proxies:
       headers:
         Host: hw8.iranichergh.com.
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/51.0.2704.63 Safari/537.36
+          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/62.0.3202.94 Safari/537.36
       path: /
     xudp: true
     servername: hw8.iranichergh.com.
   - client-fingerprint: chrome
-    name: "\U0001F1F1\U0001F1FB | @WhiteDNS | LV19|6.2MB/s|DNSOK|GPT⁺-LV"
+    name: "\U0001F1F1\U0001F1FB | @WhiteDNS | LV17|5.4MB/s|DNSOK|GPT⁺-LV"
     network: ws
     port: 443
     server: dl.plumstatic.com
@@ -674,59 +592,34 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/57.0.2987.133 Safari/537.36
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/69.0.3497.100 Safari/537.36
       path: /ws
     xudp: true
     servername: dl.plumstatic.com
-  - name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB104|6.1MB/s|DNSOK|GPT⁺-GB"
-    network: tcp
-    port: 4443
-    server: 57.129.131.200
-    type: vless
-    udp: true
-    uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-    xudp: true
   - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR95|5.5MB/s|DNSOK|GPT⁺-FR"
-    network: raw
-    port: 23576
-    reality-opts:
-      public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-      short-id: '01'
-    server: 62.210.91.2
+    name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG18|5.2MB/s|DNSOK|GPT⁺-BG"
+    network: ws
+    port: 443
+    server: assets2.plumstatic.com
     tls: true
     type: vless
     udp: true
-    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/64.0.3282.167 Safari/537.36
+      path: /ws
     xudp: true
-    servername: fuck.rkn
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US595|5.1MB/s|DNSOK|GPT⁺-US"
-    obfs: ''
-    obfs-password: ''
-    password: 'self:x6uDCwbYrdqPUcmotDvuGXOi'
-    port: 8444
-    server: vps.wannian.fun
-    skip-cert-verify: false
-    sni: vps.wannian.fun
-    type: hysteria2
-    up: ''
-  - name: "\U0001F1E8\U0001F1FE | @WhiteDNS | CY3|5.0MB/s|DNSOK|GPT⁺-CY"
-    password: ''
-    port: 9443
-    server: 46.199.75.105
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
+    servername: assets2.plumstatic.com
   - alpn:
       - h3
     down: ''
     fingerprint: ''
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE348|5.0MB/s|DNSOK|GPT⁺-DE"
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE249|5.0MB/s|DNSOK|GPT⁺-DE"
     obfs: salamander
     obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
     password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
@@ -737,26 +630,7 @@ proxies:
     type: hysteria2
     up: ''
   - client-fingerprint: chrome
-    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE7|4.9MB/s|DNSOK|GPT⁺-AE"
-    network: ws
-    port: 443
-    server: static.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 7.0; SM-J730GM Build/NRD90M)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile
-          Safari/537.36
-      path: /ws
-    xudp: true
-    servername: static.plumstatic.com
-  - client-fingerprint: chrome
-    name: "\U0001F1F1\U0001F1FB | @WhiteDNS | LV20|4.8MB/s|DNSOK|GPT⁺-LV"
+    name: "\U0001F1F1\U0001F1FB | @WhiteDNS | LV18|4.8MB/s|DNSOK|GPT⁺-LV"
     network: ws
     port: 443
     server: s3.plumstatic.com
@@ -768,41 +642,16 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/41.0.2272.101 Safari/537.36
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/69.0.3497.100 Safari/537.36
       path: /ws
     xudp: true
     servername: s3.plumstatic.com
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US596|4.6MB/s|DNSOK|GPT⁺-US"
-    obfs: ''
-    obfs-password: ''
-    password: 4afd4e1b1b0edd429b10d800a1cf64a7
-    port: 8443
-    server: 47.89.232.46
-    skip-cert-verify: true
-    sni: hysteria2.local
-    type: hysteria2
-    up: ''
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US597|4.6MB/s|DNSOK|GPT⁺-US"
-    obfs: ''
-    obfs-password: ''
-    password: 4afd4e1b1b0edd429b10d800a1cf64a7
-    port: 8443
-    server: 47.89.232.46
-    skip-cert-verify: true
-    sni: ''
-    type: hysteria2
-    up: ''
-    disable-sni: true
   - alpn:
       - h2
       - http/1.1
     client-fingerprint: firefox
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE349|4.6MB/s|DNSOK|GPT⁺-FR"
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE250|4.5MB/s|DNSOK|GPT⁺-FR"
     password: 86b37665aed94eb0e1673363e9ea4b6b
     port: 2083
     server: 77.216.141.104
@@ -811,61 +660,72 @@ proxies:
     type: trojan
     udp: true
     network: tcp
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US598|4.6MB/s|DNSOK|GPT⁺-US"
-    obfs: ''
-    obfs-password: ''
-    password: 'self:x6uDCwbYrdqPUcmotDvuGXOi'
-    port: 8444
-    server: 47.85.173.222
-    skip-cert-verify: false
-    sni: vps.wannian.fun
-    type: hysteria2
-    up: ''
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US599|4.5MB/s|DNSOK|GPT⁺-US"
-    obfs: ''
-    obfs-password: ''
-    password: 4afd4e1b1b0edd429b10d800a1cf64a7
-    port: 8443
-    server: 47.89.232.46
-    skip-cert-verify: true
-    sni: 47.89.232.46
-    type: hysteria2
-    up: ''
-  - cipher: aes-256-gcm
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US600|4.3MB/s|DNSOK|GPT⁺-US"
-    password: itzvpn@321
-    port: 8388
-    server: 135.148.42.13
-    type: ss
-    udp: true
-  - client-fingerprint: random
-    flow: xtls-rprx-vision
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR96|4.1MB/s|DNSOK|GPT⁺-FR"
-    network: tcp
-    port: 23576
-    reality-opts:
-      public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-      short-id: ''
-    server: 62.210.91.2
+  - client-fingerprint: chrome
+    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE6|4.4MB/s|DNSOK|GPT⁺-AE"
+    network: ws
+    port: 443
+    server: static.plumstatic.com
     tls: true
     type: vless
     udp: true
-    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/70.0.3538.67 Safari/537.36
+      path: /ws
     xudp: true
-    servername: fuck.rkn
+    servername: static.plumstatic.com
+  - client-fingerprint: chrome
+    encryption: mlkem768x25519plus.native.0rtt.akSjofdKlYOGikwg9mLebADYefVsD4ONpod8kMs4Vhk
+    flow: xtls-rprx-vision
+    name: "\U0001F1F8\U0001F1EA | @WhiteDNS | SE31|4.3MB/s|DNSOK|GPT⁺-SE"
+    network: ws
+    port: 443
+    server: subgift2.gcorecdn.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 3058f9e6-0276-479c-98dc-55c1187bdbcc
+    ws-opts:
+      headers:
+        Host: subgift2.gcorecdn.com
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/52.0.2743.116 Safari/537.36
+      path: /t.me-SubGift
+    xudp: true
+    servername: subgift2.gcorecdn.com
   - cipher: aes-256-gcm
-    name: "\U0001F1E8\U0001F1E6 | @WhiteDNS | CA46|4.0MB/s|DNSOK|GPT⁺-CA"
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US460|4.2MB/s|DNSOK|GPT⁺-US"
     password: itzvpn@321
     port: 8388
-    server: 192.99.151.230
+    server: 40.160.86.43
+    type: ss
+    udp: true
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL268|3.7MB/s|DNSOK|GPT⁺-NL"
+    obfs: salamander
+    obfs-password: HVD1C0uyo38mMz8B
+    password: 'capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB'
+    port: 8444
+    server: 51.15.16.68
+    skip-cert-verify: true
+    sni: vpn.local
+    type: hysteria2
+    up: ''
+  - cipher: aes-256-gcm
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US461|3.6MB/s|DNSOK|GPT⁺-US"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 185.230.230.18
     type: ss
     udp: true
   - client-fingerprint: chrome
-    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN45|3.8MB/s|DNSOK|GPT⁺-IN"
+    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN44|3.6MB/s|DNSOK|GPT⁺-IN"
     network: ws
     port: 443
     server: img2.plumstatic.com
@@ -877,63 +737,57 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/54.0.2840.71 Safari/537.36
+          Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
+          Safari/537.36
       path: /ws
     xudp: true
     servername: img2.plumstatic.com
-  - client-fingerprint: chrome
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE350|3.8MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 172.67.74.177
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/69.0.3497.100 Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
   - cipher: aes-256-gcm
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US601|3.6MB/s|DNSOK|GPT⁺-US"
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US462|3.3MB/s|DNSOK|GPT⁺-US"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
-    server: 185.230.230.18
+    server: 193.151.163.18
     type: ss
     udp: true
-  - client-fingerprint: firefox
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT274|3.5MB/s|DNSOK|GPT⁺-IT"
-    network: ws
-    port: 2096
-    server: 104.21.41.180
-    tls: true
-    type: vless
-    udp: true
-    uuid: 50414e45-4c5f-5a45-5553-843ff44251c2
-    ws-opts:
-      headers:
-        Host: k1zztyenuvbs.awzh8gevukos.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/55.0.2883.87 Safari/537.36
-      path: /stream/PANEL_ZEUS/843ff44251c2
-    xudp: true
-    servername: k1zztyenuvbs.awzh8gevukos.workers.dev
   - cipher: chacha20-ietf-poly1305
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US602|3.5MB/s|DNSOK|GPT⁺-US"
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US463|3.3MB/s|DNSOK|GPT⁺-US"
     password: DZRy4Q3QH0jUGfKFl2jDCZ
     port: 28960
     server: 138.197.89.234
     type: ss
     udp: true
+  - cipher: aes-256-gcm
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US464|3.3MB/s|DNSOK|GPT⁺-US"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 185.215.132.9
+    type: ss
+    udp: true
   - client-fingerprint: chrome
-    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE8|3.4MB/s|DNSOK|GPT⁺-AE"
+    flow: xtls-rprx-vision
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US465|3.3MB/s|DNSOK|GPT⁺-US"
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+      short-id: "d5f348390b201e86"
+    server: 207.244.243.12
+    tls: true
+    type: vless
+    udp: true
+    uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+    xudp: true
+    servername: www.cloudflare.com
+  - cipher: aes-256-gcm
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US466|3.3MB/s|DNSOK|GPT⁺-US"
+    password: itzvpn@321
+    port: 8388
+    server: 135.148.42.13
+    type: ss
+    udp: true
+  - client-fingerprint: chrome
+    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE7|3.3MB/s|DNSOK|GPT⁺-AE"
     network: ws
     port: 443
     server: blob.plumstatic.com
@@ -945,631 +799,66 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.17
-          (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/70.0.3538.67 Safari/537.36
       path: /ws
     xudp: true
     servername: blob.plumstatic.com
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR82|3.2MB/s|DNSOK|GPT⁺-FR"
+    obfs: ''
+    obfs-password: ''
+    password: dongtaiwang.com
+    port: 22000
+    server: 62.210.124.146
+    skip-cert-verify: true
+    sni: www.microsoft.com
+    type: hysteria2
+    up: ''
   - cipher: aes-256-gcm
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US603|3.2MB/s|DNSOK|GPT⁺-US"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 185.215.132.18
-    type: ss
-    udp: true
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US604|3.2MB/s|DNSOK|GPT⁺-US"
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-      short-id: "d5f348390b201e86"
-    server: 207.244.243.12
-    tls: true
-    type: vless
-    udp: true
-    uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
-    xudp: true
-    servername: www.cloudflare.com
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE351|3.1MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 443
-    server: chatgpt.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: 64726966-0000-4000-8000-740000000000
-    ws-opts:
-      headers:
-        Host: parsa-panel-dy55x.railway1385-2a46.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/52.0.2743.116 Safari/537.36
-      path: /drift
-    xudp: true
-    servername: parsa-panel-dy55x.railway1385-2a46.workers.dev
-  - cipher: aes-256-gcm
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US605|3.1MB/s|DNSOK|GPT⁺-US"
+    name: "\U0001F1E8\U0001F1E6 | @WhiteDNS | CA38|3.2MB/s|DNSOK|GPT⁺-CA"
     password: itzvpn@321
     port: 8388
-    server: 40.160.86.43
+    server: 192.99.151.230
     type: ss
     udp: true
-  - cipher: aes-256-gcm
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US606|3.0MB/s|DNSOK|GPT⁺-US"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 193.151.163.18
-    type: ss
+  - alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE251|3.1MB/s|DNSOK|GPT⁺-FR"
+    network: tcp
+    password: 7b3109586b86483e3cfbe7acf298df37
+    port: 2083
+    server: v.bitfabric.cam
+    skip-cert-verify: false
+    sni: v.bitfabric.cam
+    type: trojan
     udp: true
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US467|3.1MB/s|DNSOK|GPT⁺-US"
+    obfs: ''
+    obfs-password: ''
+    password: 4afd4e1b1b0edd429b10d800a1cf64a7
+    port: 8443
+    server: 47.89.232.46
+    skip-cert-verify: true
+    sni: 47.89.232.46
+    type: hysteria2
+    up: ''
   - cipher: aes-256-gcm
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US607|3.0MB/s|DNSOK|GPT⁺-US"
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US468|3.0MB/s|DNSOK|GPT⁺-US"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 45.86.51.18
     type: ss
     udp: true
-  - cipher: aes-256-gcm
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US608|2.9MB/s|DNSOK|GPT⁺-US"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 193.151.160.9
-    type: ss
-    udp: true
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US609|2.9MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 443
-    server: 209.126.77.206
-    tls: true
-    type: vless
-    udp: true
-    uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
-    ws-opts:
-      headers:
-        Host: xray-fqer2v7f-workspace-v5kuc1.cloady.io
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/65.0.3325.181 Safari/537.36
-      path: /ffeb22b7540ede98
-    xudp: true
-    servername: xray-fqer2v7f-workspace-v5kuc1.cloady.io
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL255|2.8MB/s|DNSOK|GPT⁺-NL"
-    obfs: salamander
-    obfs-password: HVD1C0uyo38mMz8B
-    password: 'capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB'
-    port: 8444
-    server: 51.15.16.68
-    skip-cert-verify: true
-    sni: vpn.local
-    type: hysteria2
-    up: ''
-  - client-fingerprint: chrome
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP222|2.8MB/s|DNSOK|GPT⁺-JP"
-    network: ws
-    port: 443
-    server: files2.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/50.0.2661.102 Safari/537.36
-      path: /ws
-    xudp: true
-    servername: files2.plumstatic.com
-  - name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US610|2.8MB/s|DNSOK|GPT⁺"
-    network: ws
-    port: 30016
-    server: 69.48.201.136
-    type: vless
-    udp: true
-    uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
-    ws-opts:
-      headers:
-        Host: uspanel.unixzone.us
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/66.0.3359.117 Safari/537.36
-      path: /usserver
-    xudp: true
-    servername: uspanel.unixzone.us
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US611|2.8MB/s|DNSOK|GPT⁺-US"
-    network: raw
-    port: 443
-    reality-opts:
-      public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-      short-id: "d5f348390b201e86"
-    server: 207.244.243.12
-    tls: true
-    type: vless
-    udp: true
-    uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
-    xudp: true
-    servername: www.cloudflare.com
-  - client-fingerprint: edge
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE352|2.7MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 104.17.145.43
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 6.0.1; SM-G532G Build/MMB29T)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.83 Mobile
-          Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
-  - name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US612|2.7MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 30016
-    server: uspanel.unixzone.us
-    type: vless
-    udp: true
-    uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
-    ws-opts:
-      headers:
-        Host: uspanel.unixzone.us
-        User-Agent: >-
-          Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/65.0.3325.181 Safari/537.36
-      path: /usserver
-    xudp: true
-    servername: uspanel.unixzone.us
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP223|2.7MB/s|DNSOK|GPT⁺-JP"
-    obfs: ''
-    obfs-password: ''
-    password: oracle_hy2_pass_2026
-    port: 8443
-    server: 129.225.181.46
-    skip-cert-verify: true
-    sni: ''
-    type: hysteria2
-    up: ''
-    disable-sni: true
-  - client-fingerprint: edge
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE353|2.7MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 162.159.152.118
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/64.0.3282.186 Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP224|2.7MB/s|DNSOK|GPT⁺-JP"
-    obfs: ''
-    obfs-password: ''
-    password: oracle_hy2_pass_2026
-    port: 8443
-    server: 129.225.181.46
-    skip-cert-verify: true
-    sni: ''
-    type: hysteria2
-    up: ''
-    disable-sni: true
-  - client-fingerprint: chrome
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE354|2.7MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 104.17.145.145
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/48.0.2564.109 Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
-  - client-fingerprint: chrome
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US613|2.6MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 443
-    server: content.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/46.0.2490.80 Safari/537.36
-      path: /ws
-    xudp: true
-    servername: content.plumstatic.com
-  - alterId: '0'
-    cipher: auto
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US614|2.5MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 8881
-    server: 172.232.173.175
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
-    ws-opts:
-      headers: {}
-      path: /
-    xudp: true
-  - alterId: 0
-    cipher: auto
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US615|2.5MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 8881
-    server: 172.232.173.175
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
-    ws-opts:
-      headers:
-        Host: v53.emfast.top
-      path: /
-    xudp: true
-    servername: v53.emfast.top
-  - cipher: aes-256-gcm
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US616|2.5MB/s|DNSOK|GPT⁺-US"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 185.215.132.9
-    type: ss
-    udp: true
-  - alterId: 0
-    cipher: auto
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US617|2.4MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 8881
-    server: v53.emfast.top
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
-    ws-opts:
-      headers:
-        Host: v53.emfast.top
-      path: /
-    xudp: true
-  - client-fingerprint: chrome
-    encryption: none
-    flow: xtls-rprx-vision
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US618|2.4MB/s|DNSOK|GPT⁺-US"
-    network: raw
-    port: 443
-    reality-opts:
-      public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
-      short-id: "99d2b87fbd"
-    server: 18.144.176.31
-    tls: true
-    type: vless
-    udp: true
-    uuid: 8251213a-d8d8-4386-990e-eb278943292d
-    xudp: true
-    servername: www.amd.com
-  - client-fingerprint: chrome
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG167|2.4MB/s|DNSOK|GPT⁺-SG"
-    network: ws
-    port: 443
-    server: 172.67.191.35
-    tls: true
-    type: vless
-    udp: true
-    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-    ws-opts:
-      headers:
-        Host: cdn.plumstatic.com
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/70.0.3538.102 Safari/537.36
-      path: /ws
-    xudp: true
-    servername: cdn.plumstatic.com
-  - alterId: 0
-    cipher: auto
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US619|2.4MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 39495
-    server: 129.146.77.248
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-    ws-opts:
-      headers:
-        Host: 129.146.77.248
-      path: /cctv13.m3u8
-    xudp: true
-    servername: 129.146.77.248
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP225|2.4MB/s|DNSOK|GPT⁺-JP"
-    obfs: ''
-    obfs-password: ''
-    password: oracle_hy2_pass_2026
-    port: 8443
-    server: 129.225.181.46
-    skip-cert-verify: true
-    sni: 129.225.181.46
-    type: hysteria2
-    up: ''
-  - alterId: 0
-    cipher: auto
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US620|2.3MB/s|DNSOK|GPT⁺-US"
-    network: raw
-    port: 47116
-    server: 43.173.67.42
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
-    xudp: true
-  - alpn:
-      - h3
-    down: ''
-    fingerprint: ''
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP226|2.2MB/s|DNSOK|GPT⁺-JP"
-    obfs: ''
-    obfs-password: ''
-    password: oracle_hy2_pass_2026
-    port: 8443
-    server: 129.225.181.46
-    skip-cert-verify: true
-    sni: bing.com
-    type: hysteria2
-    up: ''
-  - client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    name: "\U0001F1E6\U0001F1F9 | @WhiteDNS | AT6|2.2MB/s|DNSOK|GPT⁺-AT"
-    network: raw
-    port: 31010
-    reality-opts:
-      public-key: KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E
-      short-id: "2fb1f0c5f355bb10"
-    server: 13.143.137.15
-    tls: true
-    type: vless
-    udp: true
-    uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-    xudp: true
-    servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
-  - name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US621|2.2MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 30016
-    server: 69.48.201.136
-    type: vless
-    udp: true
-    uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
-          Safari/537.36
-      path: /usserver
-    xudp: true
-  - cipher: chacha20-ietf-poly1305
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP227|2.1MB/s|DNSOK|GPT⁺-JP"
-    password: r711ALsXTIQgmPTvUCqVkw
-    port: 1081
-    server: jp.sth-outline.giize.com
-    type: ss
-    udp: true
-  - alterId: 0
-    cipher: auto
-    name: "\U0001F1F0\U0001F1F7 | @WhiteDNS | KR40|2.0MB/s|DNSOK|GPT⁺-KR"
-    network: ws
-    port: 80
-    server: 132.145.80.230
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-    ws-opts:
-      headers:
-        Host: 132.145.80.230
-      path: /cctv13.m3u8
-    xudp: true
-    servername: 132.145.80.230
-  - alterId: 0
-    cipher: auto
-    name: "\U0001F1F0\U0001F1F7 | @WhiteDNS | KR41|2.0MB/s|DNSOK|GPT⁺-KR"
-    network: ws
-    port: 80
-    server: 132.145.80.230
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-    ws-opts:
-      headers:
-        Host: 'null'
-      path: /cctv13.m3u8
-    xudp: true
-    servername: 'null'
-  - cipher: chacha20-ietf-poly1305
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP228|2.0MB/s|DNSOK|GPT⁺-JP|(AzadNet.t.me)"
-    password: JGDTowVz1zQjcA3II5u6mA
-    port: 1081
-    server: jp.sth-outline.giize.com
-    sub_tag: (AzadNet.t.me)
-    type: ss
-    udp: true
-  - cipher: aes-128-gcm
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP229|2.0MB/s|DNSOK|GPT⁺-JP"
-    password: Vk1Zid3Cjybl80vYCWPk/g==
-    port: 10001
-    server: 138.2.6.122
-    type: ss
-    udp: true
-  - client-fingerprint: random
-    flow: xtls-rprx-vision
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US622|2.0MB/s|DNSOK|GPT⁺-US"
-    network: tcp
-    port: 23576
-    reality-opts:
-      public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-      short-id: ''
-    server: 15.204.97.219
-    tls: true
-    type: vless
-    udp: true
-    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-    xudp: true
-    servername: fuck.rkn
-  - alpn:
-      - ''
-    alterId: '0'
-    cipher: auto
-    name: "\U0001F1F0\U0001F1F7 | @WhiteDNS | KR42|2.0MB/s|DNSOK|GPT⁺-KR"
-    network: ws
-    port: 80
-    server: 132.145.80.230
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-    ws-opts:
-      headers:
-        Host: 132.145.80.230
-      path: /cctv13.m3u8
-    xudp: true
-  - alterId: '0'
-    cipher: auto
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US623|2.0MB/s|DNSOK|GPT⁺-US"
-    network: tcp
-    port: 48111
-    server: 129.146.143.80
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
-    xudp: true
-  - alpn:
-      - ''
-    alterId: '0'
-    cipher: auto
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US624|2.0MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 39495
-    server: 129.146.77.248
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-    ws-opts:
-      headers:
-        Host: none
-      path: /cctv13.m3u8
-    xudp: true
-    servername: none
-  - cipher: aes-256-gcm
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US625|1.9MB/s|DNSOK|GPT⁺-US"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 95.215.201.18
-    type: ss
-    udp: true
-  - client-fingerprint: firefox
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE355|1.9MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2053
-    server: 91.107.167.108
-    tls: true
-    type: vless
-    udp: true
-    uuid: 97e0173a-04cd-4854-ba6c-38e20556c5c3
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile
-          Safari/537.36
-      path: /
-    xudp: true
-    servername: ger.dimoby.ir
-  - alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: firefox
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE356|1.9MB/s|DNSOK|GPT⁺-DE"
-    network: tcp
-    password: 86b37665aed94eb0e1673363e9ea4b6b
-    port: 2083
-    server: 77.216.141.104
-    skip-cert-verify: false
-    sni: v2.bitfabric.cam
-    type: trojan
-    udp: true
-  - cipher: chacha20-ietf-poly1305
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP230|1.9MB/s|DNSOK|GPT⁺-JP"
-    password: 86d13a1c9e334f6b9e0373de70c51847
-    port: 1080
-    server: 172.237.13.73
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP231|1.9MB/s|DNSOK|GPT⁺-JP"
-    password: '123456'
-    port: 5555
-    server: 8.216.9.41
-    type: ss
-    udp: true
   - client-fingerprint: chrome
     encryption: >-
       mlkem768x25519plus.native.0rtt.I5ge5qOTUhKE8xpufKI84yktvqqG9qkViwYe20uFZUyGwbnK7QMv6Tih0subInSmZTyem1QFG1CDFvGfgMBu3Yw1ryNJfGjMnALAqZawBoukaROcTzxXmFAzuejDalyhxxfNJkeUefW3biOHIzcu_AairYSvJ8l_iHJpKVEKXZWPQWiq-tm_nPJz_oDDhFElaCHKnCslodSen2M6afQQ0HYKc6nKZmZwc1cHG1GKW9xHx6CBfLhFVOhT62tCvbxShul1NJgL-shELnovAtS1aHBFQKDOIiJYC7Ww0awUfsyGIFhnJIhdnqFHnkG7sOcdiWiH-ZkQ11p065zAWEQ14HTOi-aqCAsnWNwdRxwj1_qlArYd3nNF1dXKARRikbMFutC5GyyvSJxk7XwHRGWoK_q6_zK2amtIrsin6tov5kKs3UqywFJMJ2rMtgYZXpvK_TdXumLGUimIq9vFW7idpbMlv9F84NY8UbtrkyB87IQwdKqbtnuOMzxkYik-i9N5vaKcXLSdOGRpMgAKSMt5NbSyllcEh6qUTZoVb_h8ZmYij8csvbGWxodCj1WvOGoRtGGnTSpWMdG3X3ZxXlhNQ6tpIPGTfxkzjPtRjHQDcqm0fgrLjWONnkGxMQRO-Wi50vzNPzW9Vuy5BlZszdGqpjLNRLGw24JTAYKXpxiUkTxUxhO3LRC8kMvGVBgxjImwmwev1IqfPiVIMSwhV0FAMNw27nALh0qyPnNLbFpbTFuTL6V83YypFDl1yahns_AE86ufKnSAaSs_0PwMM_ZDfkhE7nRKCygaD9UjWWygRWq6fZarZahcTAqrZUYPXWxqDsrE7VRYO3ch70AHi6ZXTyKR1YcyM0Kiw3S0kxpjbtWReOJ3lXwry-BjcusDKhRsAxErDIBD6IFuY5ucRTtpfPoNgiq7rSFG8SFNvTe-_wh39Bwjj3JeRnw6kzujiKgxGiAH9GYm6LVvG2ljdWacJjSyoDE6mbFwgRCGdDh4h6eMCPs7hjQmNByx76lb0PYt-BuD9xCfiEFMoKJzTjWUvOy1gbmOrjY5xtkkByo8PCS40YRqXiYQ0Me9U5t_lsdxrvO6f7ajFHBNp_IiQOAstWu9UKC2hiABnVWbHaTFeQSp0tAx9rm5vehC0_a3EAHByGzGFUQ-QWpUO5mvGzZKpPVQrgovg2GsgepxgOMymOgv2CbLNKiwAJJyjDe5d5yXiueH3ZdppJqepXrOGuGOn3e-8RKVu3I-nCp-aMS769Yl5mmS8BYOpxW3HseSzZZMIta4hjsa7hqSgmycflvLV5x-8bM9iBFZ7iOey9oYyEkEbFN-6-Alh2dQfopjE2QNFqW6KatBKHXKHNVoayoc4ZegDKPNAEnAo9wIHkBpDFC-fVoCkGMDcRSeNbF67keruuE0xfMA8ltaklEyRwMcxVQwMhILq6vKlzpJF9OJMGVg5amP_-i4NAsKEfC8Ayp61gByykoWKTWkuLAEAYtXXNIfQ9BPvZca1BITgpC69lapO4SH1UAZ4KRxOTVtbHES_GsjM_lkTv940p3IDkG7jfvxIfY_Q9C3QVbkilRpPvg
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR97|1.9MB/s|DNSOK|GPT⁺-FR"
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR83|2.9MB/s|DNSOK|GPT⁺-FR"
     network: xhttp
     port: 37783
     reality-opts:
@@ -1585,128 +874,214 @@ proxies:
       path: /OCrp5Ajs
     xudp: true
     servername: www.yahoo.com
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE357|1.9MB/s|DNSOK|GPT⁺-FR"
+  - client-fingerprint: chrome
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP166|2.8MB/s|DNSOK|GPT⁺-JP"
     network: ws
     port: 443
-    server: net-v2.bitfabric.cam
+    server: storage.plumstatic.com
     tls: true
     type: vless
     udp: true
-    uuid: d1d12809-0eac-4599-a7e4-120379b08991
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
     ws-opts:
       headers:
-        Host: net-v2.bitfabric.cam
+        Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/65.0.3325.181 Safari/537.36
-      path: /aae83ad1a870
+          Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/65.0.3325.181 Safari/537.36
+      path: /ws
     xudp: true
-    servername: net-v2.bitfabric.cam
-  - alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    http-opts:
-      headers:
-        Host:
-          - amp-api.games.apple.com
-      path:
-        - /
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE358|1.9MB/s|DNSOK|GPT⁺-DE"
-    network: http
-    port: 39011
-    server: 63.189.233.45
+    servername: storage.plumstatic.com
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP167|2.8MB/s|DNSOK|GPT⁺-JP"
+    obfs: ''
+    obfs-password: ''
+    password: oracle_hy2_pass_2026
+    port: 8443
+    server: 129.225.181.46
+    skip-cert-verify: true
+    sni: 129.225.181.46
+    type: hysteria2
+    up: ''
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US469|2.8MB/s|DNSOK|GPT⁺-US"
+    obfs: ''
+    obfs-password: ''
+    password: 4afd4e1b1b0edd429b10d800a1cf64a7
+    port: 8443
+    server: 47.89.232.46
+    skip-cert-verify: true
+    sni: ''
+    type: hysteria2
+    up: ''
+    disable-sni: true
+  - cipher: aes-256-gcm
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US470|2.7MB/s|DNSOK|GPT⁺-US"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 193.151.160.18
+    type: ss
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US471|2.7MB/s|DNSOK|GPT⁺-US"
+    password: ''
+    port: 9443
+    server: 38.95.111.226
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US472|2.6MB/s|DNSOK|GPT⁺-US"
+    obfs: ''
+    obfs-password: ''
+    password: 4afd4e1b1b0edd429b10d800a1cf64a7
+    port: 8443
+    server: 47.89.232.46
+    skip-cert-verify: true
+    sni: hysteria2.local
+    type: hysteria2
+    up: ''
+  - name: "\U0001F1E8\U0001F1FE | @WhiteDNS | CY2|2.6MB/s|DNSOK|GPT⁺-CY"
+    password: ''
+    port: 9443
+    server: 46.199.75.105
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - client-fingerprint: chrome
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US473|2.6MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 443
+    server: content.plumstatic.com
     tls: true
     type: vless
     udp: true
-    uuid: eb4732c1-b7c4-4dae-8d6d-ca0237fcc831
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/46.0.2490.80 Safari/537.36
+      path: /ws
     xudp: true
-    servername: 63.189.233.45
-  - alpn:
-      - ''
-    alterId: '0'
-    cipher: auto
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US626|1.8MB/s|DNSOK|GPT⁺-US"
-    network: tcp
-    port: 47116
-    server: 43.173.67.42
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
-    xudp: true
+    servername: content.plumstatic.com
   - cipher: aes-256-gcm
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP232|1.8MB/s|DNSOK|GPT⁺-JP"
-    password: '123456'
-    port: 5555
-    server: 8.209.198.176
-    type: ss
-    udp: true
-  - cipher: chacha20-ietf-poly1305
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP233|1.8MB/s|DNSOK|GPT⁺-JP"
-    password: l687GgWVkR2hOKCmp799zA
-    port: 1081
-    server: jp.sth-outline.giize.com
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    country: "\U0001F1F8\U0001F1EC SG"
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP234|1.8MB/s|DNSOK|GPT⁺-JP"
-    password: '123456'
-    port: 5555
-    server: 8.216.9.217
-    type: ss
-  - cipher: aes-256-gcm
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP235|1.7MB/s|DNSOK|GPT⁺-JP"
-    password: '123456'
-    port: 5555
-    server: 8.216.8.84
-    type: ss
-    udp: true
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL256|1.7MB/s|DNSOK|GPT⁺"
-    obfs: salamander
-    obfs-password: HysteriaHowdy
-    password: HowdyHysteria2023w0W
-    port: 8443
-    server: 51.15.19.206
-    skip-cert-verify: true
-    sni: vk.com
-    type: hysteria2
-    up: ''
-  - cipher: aes-256-gcm
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP236|1.7MB/s|DNSOK|GPT⁺-JP"
-    password: '123456'
-    port: 5555
-    server: 8.211.132.94
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    country: "\U0001F1EF\U0001F1F5 JP"
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP237|1.7MB/s|DNSOK|GPT⁺-JP"
-    password: '123456'
-    port: 5555
-    server: 47.91.31.150
-    type: ss
-  - cipher: aes-256-gcm
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP238|1.7MB/s|DNSOK|GPT⁺-JP"
-    password: '123456'
-    port: 5555
-    server: 8.216.9.15
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US474|2.6MB/s|DNSOK|GPT⁺-US"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 185.215.132.18
     type: ss
     udp: true
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US627|1.7MB/s|DNSOK|GPT⁺-US"
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG130|2.5MB/s|DNSOK|GPT⁺-SG"
     network: tcp
+    port: 443
+    reality-opts:
+      public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
+      short-id: "aac3e885ab704d81"
+    server: 45.32.126.249
+    tls: true
+    type: vless
+    udp: true
+    uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
+    xudp: true
+    servername: www.microsoft.com
+  - alpn:
+      - ''
+    alterId: '0'
+    cipher: auto
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US475|2.4MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 39495
+    server: 129.146.77.248
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    udp: true
+    uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+    ws-opts:
+      headers:
+        Host: none
+      path: /cctv13.m3u8
+    xudp: true
+    servername: none
+  - alpn:
+      - h3
+    down: ''
+    fingerprint: ''
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP168|2.4MB/s|DNSOK|GPT⁺-JP"
+    obfs: ''
+    obfs-password: ''
+    password: oracle_hy2_pass_2026
+    port: 8443
+    server: 129.225.181.46
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria2
+    up: ''
+  - alterId: 0
+    cipher: auto
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US476|2.4MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 8881
+    server: v53.emfast.top
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    udp: true
+    uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
+    ws-opts:
+      headers:
+        Host: v53.emfast.top
+      path: /
+    xudp: true
+    servername: v53.emfast.top
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP169|2.3MB/s|DNSOK|GPT⁺-JP"
+    obfs: ''
+    obfs-password: ''
+    password: oracle_hy2_pass_2026
+    port: 8443
+    server: 129.225.181.46
+    skip-cert-verify: true
+    sni: ''
+    type: hysteria2
+    up: ''
+    disable-sni: true
+  - name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US477|2.3MB/s|DNSOK|GPT⁺-US"
+    password: ''
+    port: 443
+    server: 149.88.21.129
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP170|2.3MB/s|DNSOK|GPT⁺-JP"
+    obfs: ''
+    obfs-password: ''
+    password: oracle_hy2_pass_2026
+    port: 8443
+    server: 129.225.181.46
+    skip-cert-verify: true
+    sni: ''
+    type: hysteria2
+    up: ''
+    disable-sni: true
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US478|2.2MB/s|DNSOK|GPT⁺-US"
+    network: raw
     port: 443
     reality-opts:
       public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
@@ -1718,154 +1093,147 @@ proxies:
     uuid: 8251213a-d8d8-4386-990e-eb278943292d
     xudp: true
     servername: www.amd.com
-  - name: "\U0001F1E8\U0001F1E6 | @WhiteDNS | CA47|1.7MB/s|DNSOK|GPT⁺-CA"
-    password: ''
-    port: 9443
-    server: 198.44.157.19
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - alpn:
-      - ''
-    alterId: '0'
-    cipher: auto
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG168|1.7MB/s|DNSOK|GPT⁺-SG"
-    network: ws
-    port: 8443
-    server: news.zoom.us
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-    ws-opts:
-      headers:
-        Host: matrix.phonicsindia.mobi
-      path: /
-    xudp: true
-    servername: matrix.phonicsindia.mobi
   - cipher: aes-256-gcm
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US628|1.7MB/s|DNSOK|GPT⁺-US"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 193.151.160.18
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP171|2.1MB/s|DNSOK|GPT⁺-JP"
+    password: '123456'
+    port: 6666
+    server: 8.216.17.86
     type: ss
     udp: true
-  - name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US629|1.7MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 30016
-    server: 69.48.201.136
-    type: vless
-    udp: true
-    uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/70.0.3538.102 Safari/537.36
-      path: /usserver
-    xudp: true
-    servername: zoom.us
-  - name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US630|1.7MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 30016
-    server: uspanel.unixzone.us
-    type: vless
-    udp: true
-    uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
-    ws-opts:
-      headers:
-        Host: uspanel.unixzone.us
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/40.0.2214.111 Safari/537.36
-      path: /usserver
-    xudp: true
-  - client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN46|1.7MB/s|DNSOK|GPT⁺-IN"
-    network: tcp
-    port: 9444
-    reality-opts:
-      public-key: J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs
-      short-id: "a20d3ed244c76426"
-    server: 179.254.190.38
-    tls: true
-    type: vless
-    udp: true
-    uuid: 4bb0426f-693f-4f70-aed4-3731034a9af9
-    xudp: true
-    servername: node13.overcdn.ru
-  - client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    name: "\U0001F1E6\U0001F1F9 | @WhiteDNS | AT7|1.6MB/s|DNSOK|GPT⁺-AT"
-    network: tcp
-    port: 31010
-    reality-opts:
-      public-key: KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E
-      short-id: "2fb1f0c5f355bb10"
-    server: 13.143.137.15
-    tls: true
-    type: vless
-    udp: true
-    uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-    xudp: true
-    servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
+  - client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE359|1.6MB/s|DNSOK|GPT⁺-FR"
-    network: ws
+    flow: xtls-rprx-vision
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US479|2.0MB/s|DNSOK|GPT⁺-US"
+    network: raw
     port: 443
-    server: net-v.bitfabric.cam
+    reality-opts:
+      public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+      short-id: ''
+    server: 47.253.226.114
     tls: true
     type: vless
     udp: true
-    uuid: cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2
-    ws-opts:
-      headers:
-        Host: net-v.bitfabric.cam
-        User-Agent: >-
-          Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/65.0.3325.181 Safari/537.36
-      path: /c97ad0fae176
+    uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
     xudp: true
-    servername: net-v.bitfabric.cam
-  - alpn:
-      - ''
-    alterId: 0
-    cipher: auto
-    name: "\U0001F1F0\U0001F1F7 | @WhiteDNS | KR43|1.6MB/s|DNSOK|GPT⁺-KR"
+    servername: www.cloudflare.com
+  - name: "\U0001F1FB\U0001F1F3 | @WhiteDNS | VN7|2.0MB/s|DNSOK|GPT⁺-VN"
     network: tcp
-    port: 800
-    server: 129.154.61.196
+    port: 2086
+    server: 150.95.109.109
+    type: vless
+    udp: true
+    uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+    xudp: true
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US480|2.0MB/s|DNSOK|GPT⁺-US"
+    network: raw
+    port: 23576
+    reality-opts:
+      public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+      short-id: '01'
+    server: 15.204.97.219
+    tls: true
+    type: vless
+    udp: true
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    xudp: true
+    servername: fuck.rkn
+  - cipher: aes-256-gcm
+    country: "\U0001F1EF\U0001F1F5 JP"
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP172|2.0MB/s|DNSOK|GPT⁺-JP"
+    password: '123456'
+    port: 5555
+    server: 47.74.27.11
+    type: ss
+  - cipher: aes-256-gcm
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP173|2.0MB/s|DNSOK|GPT⁺-JP"
+    password: '123456'
+    port: 5555
+    server: 8.216.17.52
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP174|2.0MB/s|DNSOK|GPT⁺-JP"
+    password: '123456'
+    port: 5555
+    server: 8.209.236.2
+    type: ss
+    udp: true
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US481|2.0MB/s|DNSOK|GPT⁺-US"
+    network: tcp
+    port: 4444
+    reality-opts:
+      public-key: Ml46L5WJRNegnQxNS8shBSUn5pN-MMryfNGSMCpBInM
+      short-id: "1a2b3c4d"
+    server: 45.88.176.244
+    tls: true
+    type: vless
+    udp: true
+    uuid: 0ba903d0-850e-471f-9047-de22b71e10ac
+    xudp: true
+    servername: start.bootur.online
+  - cipher: aes-128-gcm
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP175|2.0MB/s|DNSOK|GPT⁺-JP"
+    password: Vk1Zid3Cjybl80vYCWPk/g==
+    port: 10001
+    server: 138.2.6.122
+    type: ss
+    udp: true
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP176|1.9MB/s|DNSOK|GPT⁺-JP"
+    network: raw
+    port: 443
+    reality-opts:
+      public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+      short-id: "684c7531e599dec0"
+    server: 158.101.151.157
+    tls: true
+    type: vless
+    udp: true
+    uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+    xudp: true
+    servername: www.microsoft.com
+  - cipher: aes-256-gcm
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP177|1.9MB/s|DNSOK|GPT⁺-JP"
+    password: '123456'
+    port: 5555
+    server: 8.216.8.84
+    type: ss
+    udp: true
+  - name: "\U0001F1FB\U0001F1F3 | @WhiteDNS | VN8|1.9MB/s|DNSOK|GPT⁺-VN"
+    network: raw
+    port: 2086
+    server: 150.95.109.109
+    type: vless
+    udp: true
+    uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+    xudp: true
+  - alterId: 0
+    cipher: auto
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US482|1.9MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 8881
+    server: v53.emfast.top
     skip-cert-verify: false
     tls: false
     type: vmess
     udp: true
-    uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+    uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
+    ws-opts:
+      headers:
+        Host: pull.free.video.10010.com
+      path: /
     xudp: true
-  - cipher: aes-256-gcm
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP239|1.6MB/s|DNSOK|GPT⁺-JP"
-    password: '123456'
-    port: 5555
-    server: 8.209.245.25
-    type: ss
-    udp: true
-  - name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US631|1.6MB/s|DNSOK|GPT⁺-US"
-    password: ''
-    port: 9443
-    server: 38.95.111.226
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - alterId: '0'
+    servername: pull.free.video.10010.com
+  - alterId: 0
     cipher: auto
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US632|1.6MB/s|DNSOK|GPT⁺-US"
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US483|1.9MB/s|DNSOK|GPT⁺-US"
     network: ws
     port: 39495
     server: 129.146.77.248
@@ -1879,6 +1247,275 @@ proxies:
         Host: 129.146.77.248
       path: /cctv13.m3u8
     xudp: true
+    servername: 129.146.77.248
+  - alterId: 0
+    cipher: auto
+    name: "\U0001F1F0\U0001F1F7 | @WhiteDNS | KR46|1.9MB/s|DNSOK|GPT⁺-KR"
+    network: ws
+    port: 80
+    server: 132.145.80.230
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    udp: true
+    uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+    ws-opts:
+      headers:
+        Host: 'null'
+      path: /cctv13.m3u8
+    xudp: true
+    servername: 'null'
+  - cipher: aes-256-gcm
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP178|1.9MB/s|DNSOK|GPT⁺-JP"
+    password: '123456'
+    port: 5555
+    server: 8.209.198.176
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP179|1.9MB/s|DNSOK|GPT⁺-JP"
+    password: '123456'
+    port: 5555
+    server: 47.245.54.15
+    type: ss
+    udp: true
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR84|1.8MB/s|DNSOK|GPT⁺-FR"
+    network: ws
+    port: 443
+    server: upload.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (X11; U; Linux x86_64; en-US) AppleWebKit/533.2 (KHTML,
+          like Gecko) Chrome/5.0.342.1 Safari/533.2
+      path: /ws
+    xudp: true
+    servername: upload.plumstatic.com
+  - alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    http-opts:
+      headers:
+        Host:
+          - amp-api.games.apple.com
+      path:
+        - /
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE252|1.8MB/s|DNSOK|GPT⁺-DE"
+    network: http
+    port: 39011
+    server: 63.189.233.45
+    tls: true
+    type: vless
+    udp: true
+    uuid: eb4732c1-b7c4-4dae-8d6d-ca0237fcc831
+    xudp: true
+    servername: 63.189.233.45
+  - client-fingerprint: chrome
+    name: "\U0001F1F9\U0001F1FC | @WhiteDNS | TW8|1.8MB/s|DNSOK|GPT⁺-TW"
+    network: ws
+    port: 443
+    server: tww.cf.877774.xyz
+    tls: true
+    type: vless
+    udp: true
+    uuid: 2c366360-0333-4738-9423-6d5b378e3594
+    ws-opts:
+      headers:
+        Host: tw1.bbusxxxh.top
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/54.0.2840.99 Safari/537.36
+      path: /images
+    xudp: true
+    servername: tw1.bbusxxxh.top
+  - cipher: chacha20-ietf-poly1305
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP180|1.8MB/s|DNSOK|GPT⁺-JP"
+    password: r711ALsXTIQgmPTvUCqVkw
+    port: 1081
+    server: jp.sth-outline.giize.com
+    type: ss
+    udp: true
+  - cipher: chacha20-ietf-poly1305
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP181|1.7MB/s|DNSOK|GPT⁺-JP"
+    password: JGDTowVz1zQjcA3II5u6mA
+    port: 1081
+    server: jp.sth-outline.giize.com
+    type: ss
+    udp: true
+  - cipher: chacha20-ietf-poly1305
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP182|1.7MB/s|DNSOK|GPT⁺-JP"
+    password: 86d13a1c9e334f6b9e0373de70c51847
+    port: 1080
+    server: 172.237.13.73
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP183|1.7MB/s|DNSOK|GPT⁺-JP"
+    password: '123456'
+    port: 5555
+    server: 8.211.132.94
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP184|1.7MB/s|DNSOK|GPT⁺-JP"
+    password: '123456'
+    port: 5555
+    server: 8.211.130.59
+    type: ss
+    udp: true
+  - alpn:
+      - ''
+    alterId: '0'
+    cipher: auto
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US484|1.7MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 39495
+    server: 129.146.77.248
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    udp: true
+    uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+    ws-opts:
+      headers:
+        Host: none
+      path: /cctv13.m3u8
+    xudp: true
+  - alterId: 0
+    cipher: auto
+    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN45|1.7MB/s|DNSOK|GPT⁺"
+    network: ws
+    port: 80
+    server: 152.67.8.205
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    udp: true
+    uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+    ws-opts:
+      headers: {}
+      path: /
+    xudp: true
+    servername: 152.67.8.205
+  - cipher: chacha20-ietf-poly1305
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP185|1.7MB/s|DNSOK|GPT⁺-JP"
+    password: l687GgWVkR2hOKCmp799zA
+    port: 1081
+    server: jp.sth-outline.giize.com
+    type: ss
+    udp: true
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG131|1.6MB/s|DNSOK|GPT⁺-SG"
+    network: raw
+    port: 443
+    reality-opts:
+      public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
+      short-id: "aac3e885ab704d81"
+    server: 45.32.126.249
+    tls: true
+    type: vless
+    udp: true
+    uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
+    xudp: true
+    servername: www.microsoft.com
+  - cipher: aes-256-gcm
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US485|1.6MB/s|DNSOK|GPT⁺-US"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 193.151.160.9
+    type: ss
+    udp: true
+  - name: "\U0001F1FB\U0001F1F3 | @WhiteDNS | VN9|1.6MB/s|DNSOK|GPT⁺-VN"
+    network: tcp
+    port: 2086
+    server: 150.95.109.109
+    type: vless
+    udp: true
+    uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+    xudp: true
+    servername: 150.95.109.109
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP186|1.6MB/s|DNSOK|GPT⁺-JP"
+    network: tcp
+    port: 443
+    server: 129.225.195.40
+    tls: true
+    type: vless
+    udp: true
+    uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
+    xudp: true
+    servername: oracle2.hdgame.top
+  - cipher: aes-256-gcm
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP187|1.6MB/s|DNSOK|GPT⁺-JP"
+    password: '123456'
+    port: 5555
+    server: 8.211.174.191
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US486|1.6MB/s|DNSOK|GPT⁺-US"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 137.184.89.151
+    type: ss
+    udp: true
+  - cipher: chacha20-ietf-poly1305
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG132|1.5MB/s|DNSOK|GPT⁺-SG"
+    password: '-W2B5aIckISJpMBMz-NaTw'
+    port: 1081
+    server: sg.sth-outline.giize.com
+    type: ss
+    udp: true
+  - cipher: chacha20-ietf-poly1305
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG133|1.5MB/s|DNSOK|GPT⁺-SG"
+    password: 770ba7f9cee948518cb7d17b687e0542
+    port: 1080
+    server: 172.237.73.233
+    type: ss
+    udp: true
+  - client-fingerprint: firefox
+    encryption: none
+    flow: xtls-rprx-vision
+    name: "\U0001F1E8\U0001F1F1 | @WhiteDNS | CL3|1.5MB/s|DNSOK|GPT⁺-CL"
+    network: raw
+    port: 60702
+    reality-opts:
+      public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+      short-id: "1f2519bb96e5589c"
+    server: 155.181.43.62
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4193ba00-4edd-4d44-a36d-def1ef0b5b47
+    xudp: true
+    servername: www.cloudflare.com
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: "\U0001F1E6\U0001F1F9 | @WhiteDNS | AT5|1.5MB/s|DNSOK|GPT⁺-AT"
+    network: raw
+    port: 31010
+    reality-opts:
+      public-key: KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E
+      short-id: "2fb1f0c5f355bb10"
+    server: 13.143.137.15
+    tls: true
+    type: vless
+    udp: true
+    uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+    xudp: true
+    servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
   - alpn:
       - ''
     alterId: '0'
@@ -1886,27 +1523,142 @@ proxies:
     http-opts:
       headers: {}
       path:
-        - /3x
-    name: "\U0001F1EB\U0001F1EE | @WhiteDNS | FI41|1.6MB/s|DNSOK|GPT⁺-FI"
+        - /
+    name: "\U0001F1F0\U0001F1F7 | @WhiteDNS | KR47|1.5MB/s|DNSOK|GPT⁺-KR"
     network: http
-    port: 52080
-    server: 185.212.149.7
+    port: 80
+    server: 217.142.138.61
     skip-cert-verify: false
     tls: false
     type: vmess
     udp: true
-    uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
+    uuid: ac1b933d-afff-4487-93ef-f57130a55dff
     xudp: true
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP188|1.4MB/s|DNSOK|GPT⁺-JP"
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+      short-id: "684c7531e599dec0"
+    server: 158.101.151.157
+    tls: true
+    type: vless
+    udp: true
+    uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+    xudp: true
+    servername: www.microsoft.com
+  - cipher: aes-256-gcm
+    name: "\U0001F1E8\U0001F1E6 | @WhiteDNS | CA39|1.4MB/s|DNSOK|GPT⁺-CA"
+    password: itzvpn@321
+    port: 8388
+    server: 184.107.106.77
+    type: ss
+    udp: true
   - cipher: chacha20-ietf-poly1305
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG169|1.5MB/s|DNSOK|GPT⁺-SG"
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG134|1.4MB/s|DNSOK|GPT⁺-SG"
     password: mXUlAb2kektPns0ThbCPmA
     port: 1081
     server: sg.sth-outline.giize.com
     type: ss
     udp: true
   - client-fingerprint: chrome
+    encryption: none
     flow: xtls-rprx-vision
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG170|1.5MB/s|DNSOK|GPT⁺-SG"
+    name: "\U0001F1E8\U0001F1F1 | @WhiteDNS | CL4|1.3MB/s|DNSOK|GPT⁺-CL"
+    network: tcp
+    port: 60702
+    reality-opts:
+      public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+      short-id: "1f2519bb96e5589c"
+    server: 155.181.43.62
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4193ba00-4edd-4d44-a36d-def1ef0b5b47
+    xudp: true
+    servername: www.cloudflare.com
+  - cipher: chacha20-ietf-poly1305
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG135|1.3MB/s|DNSOK|GPT⁺-SG"
+    password: '-W2B5aIckISJpMBMz-NaTw'
+    port: 1081
+    server: 172.237.73.233
+    type: ss
+    udp: true
+  - name: "\U0001F1E8\U0001F1E6 | @WhiteDNS | CA40|1.3MB/s|DNSOK|GPT⁺-CA"
+    password: ''
+    port: 9443
+    server: 198.44.157.19
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR85|1.2MB/s|DNSOK|GPT⁺-FR"
+    network: tcp
+    port: 23576
+    reality-opts:
+      public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+      short-id: ''
+    server: 62.210.91.10
+    tls: true
+    type: vless
+    udp: true
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    xudp: true
+    servername: fuck.rkn
+  - cipher: chacha20-ietf-poly1305
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG136|1.2MB/s|DNSOK|GPT⁺-SG"
+    password: vuguVfag2Zt5GjVeOGAp4A
+    port: 1081
+    server: sg.sth-outline.giize.com
+    type: ss
+    udp: true
+  - client-fingerprint: chrome
+    name: ❓ | @WhiteDNS | OT298|1.2MB/s|DNSOK|GPT⁺-SG
+    password: Z5lvhmLqSc
+    port: 48994
+    server: 173.234.15.84
+    skip-cert-verify: true
+    sni: m.microsoft.com
+    type: trojan
+    udp: true
+    network: tcp
+  - alterId: 0
+    cipher: auto
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US487|1.1MB/s|DNSOK|GPT⁺-US"
+    network: raw
+    port: 48111
+    server: 129.146.143.80
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    udp: true
+    uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
+    xudp: true
+  - alpn:
+      - ''
+    alterId: '0'
+    cipher: auto
+    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN46|1.1MB/s|DNSOK|GPT⁺-IN"
+    network: ws
+    port: 80
+    server: 152.67.8.205
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    udp: true
+    uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+    ws-opts:
+      headers: {}
+      path: /
+    xudp: true
+    servername: "\U0001F1EE\U0001F1F3in-152.67.8.205-0168 | 0.0mb"
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG137|1.0MB/s|DNSOK|GPT⁺-SG"
     network: tcp
     port: 10444
     reality-opts:
@@ -1923,7 +1675,42 @@ proxies:
       - ''
     alterId: '0'
     cipher: auto
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG171|1.5MB/s|DNSOK|GPT⁺-SG"
+    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN47|1.0MB/s|DNSOK|GPT⁺"
+    network: ws
+    port: 80
+    server: 152.67.8.205
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    udp: true
+    uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+    ws-opts:
+      headers: {}
+      path: /
+    xudp: true
+    servername: "\U0001F1EE\U0001F1F3in-152.67.8.205-0158 | 0.0mb"
+  - alterId: '0'
+    cipher: auto
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP189|883KB/s|DNSOK|GPT⁺-JP"
+    network: ws
+    port: 8081
+    server: 168.110.63.247
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    udp: true
+    uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+    ws-opts:
+      headers:
+        Host: 168.110.63.247
+      path: /vless
+    xudp: true
+    servername: 168.110.63.247
+  - alpn:
+      - ''
+    alterId: '0'
+    cipher: auto
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG138|794KB/s|DNSOK|GPT⁺-SG"
     network: ws
     port: 8443
     server: news.zoom.us
@@ -1938,240 +1725,43 @@ proxies:
       path: /
     xudp: true
     servername: matrix.phonicsindia.mobi
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE360|1.4MB/s|DNSOK|GPT⁺-DE"
-    network: tcp
-    port: 16893
-    reality-opts:
-      public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-      short-id: "849711f2b99d1176"
-    server: 91.107.185.86
-    tls: true
-    type: vless
-    udp: true
-    uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-    xudp: true
-    servername: play.google.com
-  - client-fingerprint: chrome
-    encryption: none
-    flow: xtls-rprx-vision
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP240|1.4MB/s|DNSOK|GPT⁺-JP"
-    network: raw
-    port: 443
-    reality-opts:
-      public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-      short-id: "684c7531e599dec0"
-    server: 158.101.151.157
-    tls: true
-    type: vless
-    udp: true
-    uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-    xudp: true
-    servername: www.microsoft.com
-  - client-fingerprint: chrome
-    encryption: none
-    flow: xtls-rprx-vision
-    name: "\U0001F1E8\U0001F1F1 | @WhiteDNS | CL3|1.3MB/s|DNSOK|GPT⁺-CL"
-    network: tcp
-    port: 60702
-    reality-opts:
-      public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-      short-id: "1f2519bb96e5589c"
-    server: 155.181.43.62
-    tls: true
-    type: vless
-    udp: true
-    uuid: 4193ba00-4edd-4d44-a36d-def1ef0b5b47
-    xudp: true
-    servername: www.cloudflare.com
-  - cipher: chacha20-ietf-poly1305
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG172|1.3MB/s|DNSOK|GPT⁺-SG"
-    password: vuguVfag2Zt5GjVeOGAp4A
-    port: 1081
-    server: sg.sth-outline.giize.com
-    type: ss
-    udp: true
-  - client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG173|1.3MB/s|DNSOK|GPT⁺-SG"
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
-      short-id: "e1c483f9d4437d42"
-    server: 47.84.226.221
-    tls: true
-    type: vless
-    udp: true
-    uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
-    xudp: true
-    servername: www.samsung.com
-  - name: "\U0001F1F0\U0001F1F7 | @WhiteDNS | KR44|1.2MB/s|DNSOK|GPT⁺-KR"
-    network: ws
-    port: 25555
-    server: 152.69.226.63
-    type: vless
-    udp: true
-    uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/47.0.2526.111 Safari/537.36
-      path: /
-    xudp: true
-  - client-fingerprint: chrome
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG174|1.2MB/s|DNSOK|GPT⁺-SG"
-    network: tcp
-    password: Z5lvhmLqSc
-    port: 48994
-    server: 173.234.15.84
-    skip-cert-verify: true
-    type: trojan
-    udp: true
-  - client-fingerprint: firefox
-    encryption: none
-    flow: xtls-rprx-vision
-    name: "\U0001F1E8\U0001F1F1 | @WhiteDNS | CL4|1.2MB/s|DNSOK|GPT⁺-CL"
-    network: raw
-    port: 60702
-    reality-opts:
-      public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-      short-id: "1f2519bb96e5589c"
-    server: 155.181.43.62
-    tls: true
-    type: vless
-    udp: true
-    uuid: 4193ba00-4edd-4d44-a36d-def1ef0b5b47
-    xudp: true
-    servername: www.cloudflare.com
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP241|1.2MB/s|DNSOK|GPT⁺-JP"
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-      short-id: "684c7531e599dec0"
-    server: 158.101.151.157
-    tls: true
-    type: vless
-    udp: true
-    uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-    xudp: true
-    servername: www.microsoft.com
-  - client-fingerprint: chrome
-    encryption: none
-    flow: xtls-rprx-vision
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US633|1.2MB/s|DNSOK|GPT⁺-US"
-    network: raw
-    port: 23576
-    reality-opts:
-      public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-      short-id: '01'
-    server: 15.204.97.219
-    tls: true
-    type: vless
-    udp: true
-    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-    xudp: true
-    servername: fuck.rkn
-  - client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG175|1.2MB/s|DNSOK|GPT⁺-SG"
-    network: raw
-    port: 443
-    reality-opts:
-      public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
-      short-id: "e1c483f9d4437d42"
-    server: 47.84.226.221
-    tls: true
-    type: vless
-    udp: true
-    uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
-    xudp: true
-    servername: www.samsung.com
-  - name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE361|1.2MB/s|DNSOK|GPT⁺-DE"
-    network: tcp
-    port: 49313
-    server: 159.195.207.238
-    type: vless
-    udp: true
-    uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-    xudp: true
-    servername: 159.195.207.238
-  - client-fingerprint: chrome
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG176|1.2MB/s|DNSOK|GPT⁺-SG"
-    network: tcp
-    password: Z5lvhmLqSc
-    port: 48994
-    server: 173.234.15.84
-    skip-cert-verify: true
-    sni: 173.234.15.84
-    type: trojan
-    udp: true
-  - alterId: '0'
+  - alpn:
+      - ''
+    alterId: '0'
     cipher: auto
-    name: "\U0001F1F0\U0001F1F7 | @WhiteDNS | KR45|1.1MB/s|DNSOK|GPT⁺-KR"
-    network: raw
-    port: 800
-    server: 129.154.61.196
+    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN48|728KB/s|DNSOK|GPT⁺-IN"
+    network: ws
+    port: 80
+    server: 152.67.8.205
     skip-cert-verify: false
     tls: false
     type: vmess
     udp: true
-    uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+    uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+    ws-opts:
+      headers: {}
+      path: /
     xudp: true
-  - name: ❓ | @WhiteDNS | OT308|1.0MB/s|DNSOK|GPT⁺-DE
+    servername: "\U0001F1EE\U0001F1F3in-152.67.8.205-0153 | 2.378mb"
+  - alpn:
+      - ''
+    alterId: '0'
+    cipher: auto
+    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN49|697KB/s|DNSOK|GPT⁺-IN"
     network: ws
     port: 80
-    server: gery.dimoby.ir
-    type: vless
+    server: 152.67.8.205
+    skip-cert-verify: false
+    tls: false
+    type: vmess
     udp: true
-    uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
+    uuid: 9db4c708-aef8-4359-821b-38e47990be0d
     ws-opts:
-      headers:
-        Host: gery.dimoby.ir
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/69.0.3497.100 Safari/537.36
-      path: /WEbSOCKLET
+      headers: {}
+      path: /
     xudp: true
-    servername: gery.dimoby.ir
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG177|1.0MB/s|DNSOK|GPT⁺-SG"
-    network: ws
-    port: 443
-    server: 170.114.52.2
-    tls: true
-    type: vless
-    udp: true
-    uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-    ws-opts:
-      headers:
-        Host: matrix.phonicsindia.mobi
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 7.0; Moto C Build/NRD90M.059)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
-          Safari/537.36
-      path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    xudp: true
-    servername: matrix.phonicsindia.mobi
-  - client-fingerprint: chrome
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG178|983KB/s|DNSOK|GPT⁺-SG"
-    network: tcp
-    password: Z5lvhmLqSc
-    port: 48994
-    server: matrix.phonicsindia.mobi
-    skip-cert-verify: true
-    sni: matrix.phonicsindia.mobi
-    type: trojan
-    udp: true
-  - encryption: none
-    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN47|949KB/s|DNSOK|GPT⁺-IN"
+    servername: "\U0001F1EE\U0001F1F3in-152.67.8.205-0218 | 0.31mb"
+  - name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN50|608KB/s|DNSOK|GPT⁺-IN"
     network: ws
     port: 14430
     server: 13.140.56.100
@@ -2180,167 +1770,54 @@ proxies:
     uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
     ws-opts:
       headers:
-        Host: 13.140.56.100
+        Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/56.0.2924.87 Safari/537.36
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/52.0.2743.116 Safari/537.36
       path: /vless
     xudp: true
-    servername: 13.140.56.100
   - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE362|929KB/s|DNSOK|GPT⁺-DE"
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG139|574KB/s|DNSOK|GPT⁺-SG"
+    network: tcp
+    password: Z5lvhmLqSc
+    port: 48994
+    server: 173.234.15.84
+    skip-cert-verify: true
+    sni: 173.234.15.84
+    type: trojan
+    udp: true
+  - name: "\U0001F1F0\U0001F1F7 | @WhiteDNS | KR48|512KB/s|DNSOK|GPT⁺-KR"
     network: ws
-    port: 2083
-    server: 104.26.14.111
-    tls: true
+    port: 25555
+    server: 152.69.226.63
     type: vless
     udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
     ws-opts:
       headers:
-        Host: site.check-looks.space
+        Host: 152.69.226.63
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
           like Gecko) Chrome/55.0.2883.87 Safari/537.36
       path: /
     xudp: true
-    servername: site.check-looks.space
-  - client-fingerprint: edge
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE363|860KB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 172.64.150.13
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 7.0; Redmi Note 4 Build/NRD90M)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile
-          Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE364|805KB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 91.107.188.129
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 7.1; vivo 1716 Build/N2G47H)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile
-          Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
-  - client-fingerprint: chrome
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG179|764KB/s|DNSOK|GPT⁺-SG"
-    network: tcp
-    password: Z5lvhmLqSc
-    port: 48994
-    server: matrix.phonicsindia.mobi
-    skip-cert-verify: true
-    sni: m.microsoft.com
-    type: trojan
-    udp: true
-  - alpn:
-      - http/1.1
-      - h2
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE365|755KB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2053
-    server: ger.dimoby.ir
-    tls: true
-    type: vless
-    udp: true
-    uuid: 97e0173a-04cd-4854-ba6c-38e20556c5c3
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/59.0.3071.115 Safari/537.36
-      path: /
-    xudp: true
-    servername: ger.dimoby.ir
-  - encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE366|743KB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 80
-    server: gery.dimoby.ir
-    type: vless
-    udp: true
-    uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
-    ws-opts:
-      headers:
-        Host: gery.dimoby.ir
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/69.0.3497.100 Safari/537.36
-      path: /WEbSOCKLET
-    xudp: true
-  - client-fingerprint: chrome
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG180|628KB/s|DNSOK|GPT⁺-SG"
-    password: Z5lvhmLqSc
-    port: 48994
-    server: matrix.phonicsindia.mobi
-    skip-cert-verify: true
-    sni: m.microsoft.com
-    type: trojan
-    udp: true
-    network: tcp
+    servername: 152.69.226.63
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US634|544KB/s|DNSOK|GPT⁺-US"
-    network: tcp#⛑️96@oneclickvpnkeys
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US488|512KB/s|DNSOK|GPT⁺-US"
+    network: tcp
     port: 443
     reality-opts:
-      public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-      short-id: ''
-    server: 47.253.226.114
+      public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+      short-id: "99d2b87fbd"
+    server: 18.144.176.31
     tls: true
     type: vless
     udp: true
-    uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+    uuid: 8251213a-d8d8-4386-990e-eb278943292d
     xudp: true
-    servername: www.cloudflare.com
-  - name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE367|525KB/s|DNSOK|GPT⁺-DE"
-    network: tcp
-    port: 49313
-    server: 159.195.207.238
-    type: vless
-    udp: true
-    uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-    xudp: true
-  - alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: firefox
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE368|512KB/s|DNSOK|GPT⁺-FR"
-    password: 7b3109586b86483e3cfbe7acf298df37
-    port: 2083
-    server: 77.216.138.73
-    skip-cert-verify: false
-    sni: v.bitfabric.cam
-    type: trojan
-    udp: true
-    network: tcp
+    servername: www.amd.com
 dns:
   enable: true
   prefer-h3: false
