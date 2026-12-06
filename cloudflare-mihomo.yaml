@@ -1,25 +1,6 @@
 proxies:
-  - client-fingerprint: edge
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE244|17.4MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 104.17.145.43
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/65.0.3325.181 Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
   - client-fingerprint: chrome
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR76|7.8MB/s|DNSOK|GPT⁺-FR"
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR80|7.5MB/s|DNSOK|GPT⁺-FR"
     network: ws
     port: 443
     server: data.plumstatic.com
@@ -31,64 +12,14 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/46.0.2490.80 Safari/537.36
+          Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile
+          Safari/537.36
       path: /ws
     xudp: true
     servername: data.plumstatic.com
-  - alpn:
-      - h2
-    client-fingerprint: chrome
-    name: "\U0001F1EB\U0001F1EE | @WhiteDNS | FI42|7.7MB/s|DNSOK|GPT⁺-FI"
-    network: xhttp
-    port: 443
-    server: pics.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    xhttp-opts:
-      host: pics.plumstatic.com
-      mode: auto
-      path: /xh
-    xudp: true
-    servername: pics.plumstatic.com
   - client-fingerprint: chrome
-    name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG17|7.7MB/s|DNSOK|GPT⁺-BG"
-    network: ws
-    port: 443
-    server: mirror.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/57.0.2987.133 Safari/537.36
-      path: /ws
-    xudp: true
-    servername: mirror.plumstatic.com
-  - encryption: none
-    name: "\U0001F1EB\U0001F1EE | @WhiteDNS | FI43|7.7MB/s|DNSOK|GPT⁺-FI"
-    network: ws
-    port: 80
-    server: 104.21.57.43
-    type: vless
-    udp: true
-    uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
-    ws-opts:
-      headers:
-        Host: fi-edge-1.vn-3465d4b6.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/57.0.2987.133 Safari/537.36
-      path: /ws
-    xudp: true
-  - client-fingerprint: chrome
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT65|7.5MB/s|DNSOK|GPT⁺-IT"
+    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT35|7.5MB/s|DNSOK|GPT⁺-IT"
     network: ws
     port: 443
     server: audio.plumstatic.com
@@ -100,13 +31,32 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/54.0.2840.71 Safari/537.36
+          Mozilla/5.0 (Linux; Android 7.1.1; CPH1723 Build/N6F26Q)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile
+          Safari/537.36
       path: /ws
     xudp: true
     servername: audio.plumstatic.com
   - client-fingerprint: chrome
-    name: "\U0001F1F1\U0001F1FB | @WhiteDNS | LV17|5.4MB/s|DNSOK|GPT⁺-LV"
+    name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG14|7.4MB/s|DNSOK|GPT⁺-BG"
+    network: ws
+    port: 443
+    server: mirror.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/56.0.2924.87 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: mirror.plumstatic.com
+  - client-fingerprint: chrome
+    name: "\U0001F1F1\U0001F1FB | @WhiteDNS | LV18|6.3MB/s|DNSOK|GPT⁺-LV"
     network: ws
     port: 443
     server: dl.plumstatic.com
@@ -118,49 +68,13 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/69.0.3497.100 Safari/537.36
+          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/61.0.3163.100 Safari/537.36
       path: /ws
     xudp: true
     servername: dl.plumstatic.com
   - client-fingerprint: chrome
-    name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG18|5.2MB/s|DNSOK|GPT⁺-BG"
-    network: ws
-    port: 443
-    server: assets2.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/64.0.3282.167 Safari/537.36
-      path: /ws
-    xudp: true
-    servername: assets2.plumstatic.com
-  - client-fingerprint: chrome
-    name: "\U0001F1F1\U0001F1FB | @WhiteDNS | LV18|4.8MB/s|DNSOK|GPT⁺-LV"
-    network: ws
-    port: 443
-    server: s3.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/69.0.3497.100 Safari/537.36
-      path: /ws
-    xudp: true
-    servername: s3.plumstatic.com
-  - client-fingerprint: chrome
-    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE6|4.4MB/s|DNSOK|GPT⁺-AE"
+    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE8|5.1MB/s|DNSOK|GPT⁺-AE"
     network: ws
     port: 443
     server: static.plumstatic.com
@@ -172,13 +86,47 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/70.0.3538.67 Safari/537.36
+          Mozilla/5.0 (Linux; Android 6.0.1; SM-G532G Build/MMB29T)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.83 Mobile
+          Safari/537.36
       path: /ws
     xudp: true
     servername: static.plumstatic.com
   - client-fingerprint: chrome
-    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN44|3.6MB/s|DNSOK|GPT⁺-IN"
+    name: "\U0001F1F1\U0001F1FB | @WhiteDNS | LV19|4.7MB/s|DNSOK|GPT⁺-LV"
+    network: ws
+    port: 443
+    server: s3.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/65.0.3325.181 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: s3.plumstatic.com
+  - name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US435|4.3MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 2095
+    server: www.fbi.gov
+    type: vless
+    udp: true
+    uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+    ws-opts:
+      headers:
+        Host: openapi.letmeshow.dpdns.org
+        User-Agent: >-
+          Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/533.4
+          (KHTML, like Gecko) Chrome/5.0.375.99 Safari/533.4
+      path: /
+    xudp: true
+  - client-fingerprint: chrome
+    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN39|3.8MB/s|DNSOK|GPT⁺-IN"
     network: ws
     port: 443
     server: img2.plumstatic.com
@@ -190,14 +138,13 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
-          Safari/537.36
+          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/55.0.2883.87 Safari/537.36
       path: /ws
     xudp: true
     servername: img2.plumstatic.com
   - client-fingerprint: chrome
-    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE7|3.3MB/s|DNSOK|GPT⁺-AE"
+    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE9|3.4MB/s|DNSOK|GPT⁺-AE"
     network: ws
     port: 443
     server: blob.plumstatic.com
@@ -209,16 +156,16 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/70.0.3538.67 Safari/537.36
+          Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/51.0.2704.63 Safari/537.36
       path: /ws
     xudp: true
     servername: blob.plumstatic.com
   - client-fingerprint: chrome
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP166|2.8MB/s|DNSOK|GPT⁺-JP"
+    name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG15|3.3MB/s|DNSOK|GPT⁺-BG"
     network: ws
     port: 443
-    server: storage.plumstatic.com
+    server: assets2.plumstatic.com
     tls: true
     type: vless
     udp: true
@@ -227,13 +174,61 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/65.0.3325.181 Safari/537.36
+          Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.102 Safari/537.36
       path: /ws
     xudp: true
-    servername: storage.plumstatic.com
+    servername: assets2.plumstatic.com
+  - name: ❓ | @WhiteDNS | OT325|3.1MB/s|DNSOK|GPT⁺-SG
+    network: ws
+    port: 80
+    server: 188.114.99.137
+    type: vless
+    udp: true
+    uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+    ws-opts:
+      headers:
+        Host: sg2.encryzon.com
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/70.0.3538.110 Safari/537.36
+      path: /
+    xudp: true
   - client-fingerprint: chrome
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US473|2.6MB/s|DNSOK|GPT⁺-US"
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP192|2.8MB/s|DNSOK|GPT⁺-JP"
+    network: ws
+    port: 443
+    server: files2.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/46.0.2490.86 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: files2.plumstatic.com
+  - name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US445|2.6MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 2095
+    server: cloudflare-dns.com
+    type: vless
+    udp: true
+    uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+    ws-opts:
+      headers:
+        Host: openapi.letmeshow.dpdns.org
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/46.0.2490.80 Safari/537.36
+      path: /
+    xudp: true
+  - client-fingerprint: chrome
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US446|2.6MB/s|DNSOK|GPT⁺-US"
     network: ws
     port: 443
     server: content.plumstatic.com
@@ -243,34 +238,15 @@ proxies:
     uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
     ws-opts:
       headers:
-        Host: ''
+        Host: content.plumstatic.com
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/46.0.2490.80 Safari/537.36
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/67.0.3396.99 Safari/537.36
       path: /ws
     xudp: true
     servername: content.plumstatic.com
   - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR84|1.8MB/s|DNSOK|GPT⁺-FR"
-    network: ws
-    port: 443
-    server: upload.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: >-
-          Mozilla/5.0 (X11; U; Linux x86_64; en-US) AppleWebKit/533.2 (KHTML,
-          like Gecko) Chrome/5.0.342.1 Safari/533.2
-      path: /ws
-    xudp: true
-    servername: upload.plumstatic.com
-  - client-fingerprint: chrome
-    name: "\U0001F1F9\U0001F1FC | @WhiteDNS | TW8|1.8MB/s|DNSOK|GPT⁺-TW"
+    name: "\U0001F1F9\U0001F1FC | @WhiteDNS | TW8|1.3MB/s|DNSOK|GPT⁺-TW"
     network: ws
     port: 443
     server: tww.cf.877774.xyz
@@ -282,8 +258,8 @@ proxies:
       headers:
         Host: tw1.bbusxxxh.top
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/54.0.2840.99 Safari/537.36
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/48.0.2564.109 Safari/537.36
       path: /images
     xudp: true
     servername: tw1.bbusxxxh.top
