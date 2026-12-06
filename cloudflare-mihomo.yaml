@@ -1,22 +1,22 @@
 proxies:
-  - encryption: mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g
+  - encryption: mlkem768x25519plus.native.0rtt.dQbYeJPo4efEGu8T4Gy-A_GIFQcUik9J9LhlksRcNEU
     http-opts:
       headers:
         Host:
           - render.com
       path:
         - /
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE273|31.0MB/s|DNSOK|GPT⁺-DE"
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE474|27.6MB/s|DNSOK|GPT⁺-DE"
     network: http
-    port: 22
-    server: dev.rivenbrook.com
+    port: 25565
+    server: www.irangame.lifestyle
     type: vless
     udp: true
-    uuid: 040080b0-dbf1-00ff-861f-9f7a794e1976
+    uuid: bd6bcead-5a77-43a3-847b-3e09e9289f96
     xudp: true
   - client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT34|7.5MB/s|DNSOK|GPT⁺-IT"
+    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT295|22.8MB/s|DNSOK|GPT⁺-IT"
     network: ws
     port: 443
     server: thumbs.plumstatic.com
@@ -28,50 +28,601 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+          Mozilla/5.0 (Linux; Android 7.1; Mi A1 Build/N2G47H)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile
+          Safari/537.36
       path: /ws
     xudp: true
     servername: thumbs.plumstatic.com
   - client-fingerprint: chrome
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE283|7.3MB/s|DNSOK|GPT⁺-DE"
+    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT296|21.5MB/s|DNSOK|GPT⁺-IT"
     network: ws
-    port: 2087
-    server: 104.16.241.99
+    port: 443
+    server: audio.plumstatic.com
     tls: true
     type: vless
     udp: true
-    uuid: 71748931-046a-4b26-a61f-81f87950fda5
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
     ws-opts:
       headers:
-        Host: vpn.parsvisit.org
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/68.0.3440.1805 Safari/537.36 MVisionPlayer/1.0.0.0
+      path: /ws
+    xudp: true
+    servername: audio.plumstatic.com
+  - client-fingerprint: chrome
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR136|20.2MB/s|DNSOK|GPT⁺-FR"
+    network: ws
+    port: 443
+    server: data.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: data.plumstatic.com
+  - client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE483|17.6MB/s|DNSOK|GPT⁺-DE"
+    network: ws
+    port: 443
+    server: cloudflare.dev
+    tls: true
+    type: vless
+    udp: true
+    uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
+    ws-opts:
+      headers:
+        Host: xtdp.akaram-5624-cba.workers.dev
         User-Agent: >-
           Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/64.0.3282.186 Safari/537.36
+          like Gecko) Chrome/70.0.3538.110 Safari/537.36
       path: /
     xudp: true
-    servername: vpn.parsvisit.org
+    servername: xtdp.akaram-5624-cba.workers.dev
   - client-fingerprint: chrome
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE285|7.0MB/s|DNSOK|GPT⁺-DE"
+    name: "\U0001F1F1\U0001F1FB | @WhiteDNS | LV19|8.6MB/s|DNSOK|GPT⁺-LV"
     network: ws
-    port: 2087
-    server: 104.21.6.251
+    port: 443
+    server: dl.plumstatic.com
     tls: true
     type: vless
     udp: true
-    uuid: 71748931-046a-4b26-a61f-81f87950fda5
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
     ws-opts:
       headers:
-        Host: vpn.parsvisit.org
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/50.0.2661.94 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: dl.plumstatic.com
+  - name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE15|7.7MB/s|DNSOK|GPT⁺-BE"
+    network: ws
+    port: 2086
+    server: 172.67.155.136
+    type: vless
+    udp: true
+    uuid: 73796e63-0000-4000-8000-000000000007
+    ws-opts:
+      headers:
+        Host: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.67 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE493|6.8MB/s|DNSOK|GPT⁺-DE"
+    network: ws
+    port: 443
+    server: cloudflare.dev
+    tls: true
+    type: vless
+    udp: true
+    uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
+    ws-opts:
+      headers:
+        Host: xtdp.akaram-5624-cba.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko)
+          Slackware/Chrome/12.0.742.100 Safari/534.30
+      path: /sync
+    xudp: true
+    servername: xtdp.akaram-5624-cba.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG23|6.4MB/s|DNSOK|GPT⁺-BG"
+    network: ws
+    port: 443
+    server: mirror.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/56.0.2924.87 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: mirror.plumstatic.com
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1ED\U0001F1FA | @WhiteDNS | HU3|6.4MB/s|DNSOK|GPT⁺-HU|(AzadNet.t.me)"
+    network: ws
+    port: 2083
+    server: 172.67.131.125
+    sub_tag: (AzadNet.t.me)
+    tls: true
+    type: vless
+    udp: true
+    uuid: f418674e-f518-4318-8ff9-e10000000046
+    ws-opts:
+      headers:
+        Host: smart-edge-424.arti98399-1905.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/41.0.2228.0 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: smart-edge-424.arti98399-1905.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1ED\U0001F1FA | @WhiteDNS | HU4|6.2MB/s|DNSOK|GPT⁺-HU"
+    network: ws
+    port: 2083
+    server: 172.67.131.125
+    tls: true
+    type: vless
+    udp: true
+    uuid: f418674e-f518-4318-8ff9-e10000000046
+    ws-opts:
+      headers:
+        Host: smart-edge-424.arti98399-1905.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 7.0; SM-G610F Build/NRD90M)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile
+          Safari/537.36
+      path: /
+    xudp: true
+    servername: smart-edge-424.arti98399-1905.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE495|6.1MB/s|DNSOK|GPT⁺-DE"
+    network: ws
+    port: 443
+    server: tether.dev
+    tls: true
+    type: vless
+    udp: true
+    uuid: dd2525ab-e5b7-58c4-a9b4-511100000000
+    ws-opts:
+      headers:
+        Host: xtdp.akaram-5624-cba.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/68.0.3440.1805 Safari/537.36 MVisionPlayer/1.0.0.0
+      path: /sync
+    xudp: true
+    servername: xtdp.akaram-5624-cba.workers.dev
+  - alpn:
+      - h2
+    client-fingerprint: chrome
+    name: "\U0001F1EB\U0001F1EE | @WhiteDNS | FI52|6.0MB/s|DNSOK|GPT⁺-FI"
+    network: xhttp
+    port: 443
+    server: pics.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    xhttp-opts:
+      host: pics.plumstatic.com
+      mode: auto
+      path: /xh
+    xudp: true
+    servername: pics.plumstatic.com
+  - client-fingerprint: chrome
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL306|6.0MB/s|DNSOK|GPT⁺-NL"
+    network: ws
+    port: 443
+    server: 172.67.155.222
+    tls: true
+    type: vless
+    udp: true
+    uuid: 82b279c6-5cba-3a96-f8bd-780a00000035
+    ws-opts:
+      headers:
+        Host: pi7ews-woj41w-7wx0gk.ho3ein13-3af.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
+          Safari/537.36
+      path: /
+    xudp: true
+    servername: pi7ews-woj41w-7wx0gk.ho3ein13-3af.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL307|6.0MB/s|DNSOK|GPT⁺-NL"
+    network: ws
+    port: 443
+    server: 172.67.184.45
+    tls: true
+    type: vless
+    udp: true
+    uuid: 82b279c6-5cba-3a96-f8bd-780a00000045
+    ws-opts:
+      headers:
+        Host: pi7ews-woj41w-7wx0gk.ho3ein13-3af.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 7.0; SM-G610F Build/NRD90M)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile
+          Safari/537.36
+      path: /
+    xudp: true
+    servername: pi7ews-woj41w-7wx0gk.ho3ein13-3af.workers.dev
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL308|5.6MB/s|DNSOK|GPT⁺-NL"
+    network: ws
+    port: 443
+    server: 172.67.155.222
+    tls: true
+    type: vless
+    udp: true
+    uuid: 82b279c6-5cba-3a96-f8bd-780a00000035
+    ws-opts:
+      headers:
+        Host: pi7ews-woj41w-7wx0gk.ho3ein13-3af.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/49.0.2623.87 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: pi7ews-woj41w-7wx0gk.ho3ein13-3af.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1E8\U0001F1ED | @WhiteDNS | CH44|5.6MB/s|DNSOK|GPT⁺-CH"
+    network: ws
+    port: 443
+    server: 172.67.133.103
+    tls: true
+    type: vless
+    udp: true
+    uuid: 5f11c240-89df-494c-9c81-8b619023bb58
+    ws-opts:
+      headers:
+        Host: 789156.xyz
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/42.0.2311.90 Safari/537.36
+      path: /?ed=2048fp=chromefp=chrome
+    xudp: true
+    servername: 789156.xyz
+  - client-fingerprint: chrome
+    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE13|5.0MB/s|DNSOK|GPT⁺-AE"
+    network: ws
+    port: 443
+    server: static.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/49.0.2623.112 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: static.plumstatic.com
+  - alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE499|4.9MB/s|DNSOK|GPT⁺-FR"
+    network: ws
+    port: 443
+    server: net-v.bitfabric.cam
+    tls: true
+    type: vless
+    udp: true
+    uuid: cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2
+    ws-opts:
+      headers:
+        Host: net-v.bitfabric.cam
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.102 Safari/537.36
+      path: /c97ad0fae176
+    xudp: true
+    servername: net-v.bitfabric.cam
+  - client-fingerprint: chrome
+    name: "\U0001F1F1\U0001F1FB | @WhiteDNS | LV20|4.5MB/s|DNSOK|GPT⁺-LV"
+    network: ws
+    port: 443
+    server: s3.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 7.0; Moto G (5) Build/NPPS25.137-93-14)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
+          Safari/537.36
+      path: /ws
+    xudp: true
+    servername: s3.plumstatic.com
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE14|4.2MB/s|DNSOK|GPT⁺-AE"
+    network: ws
+    port: 443
+    server: 104.21.108.4
+    tls: true
+    type: vless
+    udp: true
+    uuid: fa45096d-bed0-ad80-c773-23c300000018
+    ws-opts:
+      headers:
+        Host: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 7.0; Moto G (5) Build/NPPS25.137-93-14)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
+          Safari/537.36
+      path: /
+    xudp: true
+    servername: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT298|3.5MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 443
+    server: a2c.ir
+    tls: true
+    type: vless
+    udp: true
+    uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+    ws-opts:
+      headers:
+        Host: flow-turbo-727.deloy10120.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/55.0.2883.87 Safari/537.36
+      path: /
+    xudp: true
+    servername: flow-turbo-727.deloy10120.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT299|3.4MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 443
+    server: a2c.ir
+    tls: true
+    type: vless
+    udp: true
+    uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+    ws-opts:
+      headers:
+        Host: flow-turbo-727.deloy10120.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/59.0.3071.115 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: flow-turbo-727.deloy10120.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE15|3.3MB/s|DNSOK|GPT⁺-AE"
+    network: ws
+    port: 443
+    server: blob.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/47.0.2526.111 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: blob.plumstatic.com
+  - client-fingerprint: chrome
+    name: "\U0001F1EE\U0001F1F3 | @WhiteDNS | IN34|3.2MB/s|DNSOK|GPT⁺-IN"
+    network: ws
+    port: 443
+    server: img2.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/54.0.2840.99 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: img2.plumstatic.com
+  - encryption: none
+    name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE17|3.1MB/s|DNSOK|GPT⁺-BE"
+    network: ws
+    port: 2086
+    server: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+    type: vless
+    udp: true
+    uuid: 73796e63-0000-4000-8000-000000000007
+    ws-opts:
+      headers:
+        Host: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/70.0.3538.110 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1E6\U0001F1EA | @WhiteDNS | AE17|3.0MB/s|DNSOK|GPT⁺-AE"
+    network: ws
+    port: 443
+    server: 104.21.108.4
+    tls: true
+    type: vless
+    udp: true
+    uuid: fa45096d-bed0-ad80-c773-23c300000018
+    ws-opts:
+      headers:
+        Host: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
         User-Agent: >-
           Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
           Chrome/55.0.2883.87 Safari/537.36
       path: /
     xudp: true
-    servername: vpn.parsvisit.org
+    servername: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE503|2.9MB/s|DNSOK|GPT⁺-GB"
+    network: ws
+    port: 443
+    server: 172.67.160.188
+    tls: true
+    type: vless
+    udp: true
+    uuid: 443b1e88-41fa-43bb-ff6c-982544254b74
+    ws-opts:
+      headers:
+        Host: wandering-river-cd33.mramezanian1375.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.102 Safari/537.36
+      path: /87fab74555d6e093
+    xudp: true
+    servername: wandering-river-cd33.mramezanian1375.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP307|2.7MB/s|DNSOK|GPT⁺-JP"
+    network: ws
+    port: 443
+    server: files2.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 7.0; SM-G610M) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
+      path: /ws
+    xudp: true
+    servername: files2.plumstatic.com
   - client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR91|6.7MB/s|DNSOK|GPT⁺-FR"
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US781|2.7MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 8443
+    server: 104.24.154.5
+    tls: true
+    type: vless
+    udp: true
+    uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+    ws-opts:
+      headers:
+        Host: flow-turbo-727.deloy10120.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/52.0.2743.116 Safari/537.36
+      path: /
+    xudp: true
+    servername: flow-turbo-727.deloy10120.workers.dev
+  - name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE18|2.6MB/s|DNSOK|GPT⁺-BE"
+    network: ws
+    port: 2095
+    server: 172.67.155.136
+    type: vless
+    udp: true
+    uuid: 73796e63-0000-4000-8000-000000000008
+    ws-opts:
+      headers:
+        Host: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko)
+          Chrome/12.0.742.100 Safari/534.30
+      path: /sync
+    xudp: true
+    servername: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+  - alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE504|2.6MB/s|DNSOK|GPT⁺-FR"
+    network: ws
+    port: 443
+    server: net-v2.bitfabric.cam
+    tls: true
+    type: vless
+    udp: true
+    uuid: d1d12809-0eac-4599-a7e4-120379b08991
+    ws-opts:
+      headers:
+        Host: net-v2.bitfabric.cam
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/62.0.3202.89 Safari/537.36
+      path: /aae83ad1a870
+    xudp: true
+    servername: net-v2.bitfabric.cam
+  - client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE505|2.5MB/s|DNSOK|GPT⁺-GB"
+    network: ws
+    port: 443
+    server: wandering-river-cd33.mramezanian1375.workers.dev
+    tls: true
+    type: vless
+    udp: true
+    uuid: 443b1e88-41fa-43bb-ff6c-982544254b74
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
+      path: /87fab74555d6e093
+    xudp: true
+    servername: wandering-river-cd33.mramezanian1375.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US788|2.5MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 443
+    server: content.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 5.1; A37f Build/LMY47V) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/43.0.2357.93 Mobile Safari/537.36
+      path: /ws
+    xudp: true
+    servername: content.plumstatic.com
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR156|2.5MB/s|DNSOK|GPT⁺-FR"
     network: ws
     port: 443
     server: pub.plumstatic.com
@@ -83,33 +634,242 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (X11; U; Linux x86_64; en-US) AppleWebKit/533.2 (KHTML,
-          like Gecko) Chrome/5.0.342.1 Safari/533.2
+          Mozilla/5.0 (Linux; Android 5.1; A37f Build/LMY47V) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/43.0.2357.93 Mobile Safari/537.36
       path: /ws
     xudp: true
     servername: pub.plumstatic.com
-  - client-fingerprint: edge
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE288|6.0MB/s|DNSOK|GPT⁺-DE"
+  - name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE19|2.4MB/s|DNSOK|GPT⁺-BE"
     network: ws
-    port: 2083
-    server: 162.159.152.118
+    port: 2095
+    server: 104.21.64.198
+    type: vless
+    udp: true
+    uuid: 73796e63-0000-4000-8000-000000000008
+    ws-opts:
+      headers:
+        Host: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/46.0.2490.80 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG24|2.4MB/s|DNSOK|GPT⁺-BG"
+    network: ws
+    port: 443
+    server: assets2.plumstatic.com
     tls: true
     type: vless
     udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
     ws-opts:
       headers:
-        Host: site.check-looks.space
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 7.0; SM-G610F Build/NRD90M)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile
+          Safari/537.36
+      path: /ws
+    xudp: true
+    servername: assets2.plumstatic.com
+  - client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE506|2.4MB/s|DNSOK|GPT⁺-GB"
+    network: ws
+    port: 443
+    server: 104.21.14.228
+    tls: true
+    type: vless
+    udp: true
+    uuid: 443b1e88-41fa-43bb-ff6c-982544254b74
+    ws-opts:
+      headers:
+        Host: wandering-river-cd33.mramezanian1375.workers.dev
         User-Agent: >-
           Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/64.0.3282.186 Safari/537.36
-      path: /
+          like Gecko) Chrome/70.0.3538.110 Safari/537.36
+      path: /87fab74555d6e093
     xudp: true
-    servername: site.check-looks.space
+    servername: wandering-river-cd33.mramezanian1375.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG181|2.4MB/s|DNSOK|GPT⁺-SG"
+    network: ws
+    port: 443
+    server: 172.67.191.35
+    tls: true
+    type: vless
+    udp: true
+    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+    ws-opts:
+      headers:
+        Host: cdn.plumstatic.com
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/65.0.3325.181 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: cdn.plumstatic.com
   - client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG18|3.0MB/s|DNSOK|GPT⁺-BG"
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG182|2.3MB/s|DNSOK|GPT⁺-SG"
+    network: ws
+    port: 443
+    server: cdn.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+    ws-opts:
+      headers:
+        Host: cdn.plumstatic.com
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 6.0.1; SM-J700M Build/MMB29K)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
+          Safari/537.36
+      path: /ws
+    xudp: true
+    servername: cdn.plumstatic.com
+  - client-fingerprint: chrome
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG183|2.3MB/s|DNSOK|GPT⁺-SG"
+    network: ws
+    port: 443
+    server: 104.21.68.62
+    tls: true
+    type: vless
+    udp: true
+    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+    ws-opts:
+      headers:
+        Host: cdn.plumstatic.com
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/70.0.3538.67 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: cdn.plumstatic.com
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE507|2.3MB/s|DNSOK|GPT⁺-DE|(AzadNet.t.me)"
+    network: ws
+    port: 8443
+    server: dry-snow-82af.xncncnxnnsnz.workers.dev
+    sub_tag: (AzadNet.t.me)
+    tls: true
+    type: vless
+    udp: true
+    uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko)
+          Chrome/12.0.742.100 Safari/534.30
+      path: /
+    xudp: true
+    servername: dry-snow-82af.xncncnxnnsnz.workers.dev
+  - name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE20|2.2MB/s|DNSOK|GPT⁺-BE"
+    network: ws
+    port: 2086
+    server: 104.21.64.198
+    type: vless
+    udp: true
+    uuid: 73796e63-0000-4000-8000-000000000007
+    ws-opts:
+      headers:
+        Host: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/63.0.3239.132 Safari/537.36
+      path: /
+    xudp: true
+  - client-fingerprint: chrome
+    name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE21|1.9MB/s|DNSOK|GPT⁺-BE"
+    network: ws
+    port: 443
+    server: 172.67.134.136
+    tls: true
+    type: vless
+    udp: true
+    uuid: fa45096d-bed0-ad80-c773-23c300000003
+    ws-opts:
+      headers:
+        Host: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/69.0.3497.100 Safari/537.36
+      path: /
+    xudp: true
+    servername: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+  - name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE22|1.9MB/s|DNSOK|GPT⁺-BE"
+    network: ws
+    port: 2086
+    server: 104.21.64.198
+    type: vless
+    udp: true
+    uuid: 73796e63-0000-4000-8000-000000000007
+    ws-opts:
+      headers:
+        Host: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/45.0.2454.85 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE23|1.8MB/s|DNSOK|GPT⁺-BE"
+    network: ws
+    port: 443
+    server: 172.67.209.13
+    tls: true
+    type: vless
+    udp: true
+    uuid: fa45096d-bed0-ad80-c773-23c30000001b
+    ws-opts:
+      headers:
+        Host: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/46.0.2490.80 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+  - encryption: none
+    name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE24|1.7MB/s|DNSOK|GPT⁺-BE"
+    network: ws
+    port: 2095
+    server: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+    type: vless
+    udp: true
+    uuid: 73796e63-0000-4000-8000-000000000008
+    ws-opts:
+      headers:
+        Host: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.67 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+  - name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE25|1.7MB/s|DNSOK|GPT⁺-BE"
+    network: ws
+    port: 2095
+    server: 104.21.64.198
+    type: vless
+    udp: true
+    uuid: 73796e63-0000-4000-8000-000000000008
+    ws-opts:
+      headers:
+        Host: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/46.0.2490.86 Safari/537.36
+      path: /
+    xudp: true
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1E7\U0001F1EC | @WhiteDNS | BG25|1.6MB/s|DNSOK|GPT⁺-BG"
     network: ws
     port: 443
     server: assets2.plumstatic.com
@@ -121,11 +881,87 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/41.0.2272.76 Safari/537.36
+          Mozilla/5.0 (Linux; Android 7.0; SM-G570M) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
       path: /ws
     xudp: true
     servername: assets2.plumstatic.com
+  - client-fingerprint: chrome
+    name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE26|1.6MB/s|DNSOK|GPT⁺-BE"
+    network: ws
+    port: 443
+    server: 172.67.209.13
+    tls: true
+    type: vless
+    udp: true
+    uuid: fa45096d-bed0-ad80-c773-23c30000001b
+    ws-opts:
+      headers:
+        Host: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/49.0.2623.87 Safari/537.36
+      path: /
+    xudp: true
+    servername: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+  - name: "\U0001F1E7\U0001F1EA | @WhiteDNS | BE27|1.4MB/s|DNSOK|GPT⁺-BE"
+    network: ws
+    port: 2095
+    server: 172.67.155.136
+    type: vless
+    udp: true
+    uuid: 73796e63-0000-4000-8000-000000000008
+    ws-opts:
+      headers:
+        Host: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/51.0.2704.103 Safari/537.36
+      path: /
+    xudp: true
+  - alpn:
+      - http/1.1
+    client-fingerprint: unsafe
+    encryption: mlkem768x25519plus.native.0rtt.1NcyCu6ue5CKimjX6AHfULKg5BOqMRfT6UoU0-kIXVU
+    flow: xtls-rprx-vision
+    name: "\U0001F1F8\U0001F1EA | @WhiteDNS | SE39|1.2MB/s|DNSOK|GPT⁺-SE"
+    network: ws
+    port: 443
+    server: perplexity.ai
+    tls: true
+    type: vless
+    udp: true
+    uuid: 53898a0c-ccc7-493b-b2aa-bf5201047d6e
+    ws-opts:
+      headers:
+        Host: server39.subgift.ir
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 7.0; BLL-L22 Build/HUAWEIBLL-L22)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile
+          Safari/537.36
+      path: /t.me-SubGift
+    xudp: true
+    servername: server39.subgift.ir
+  - alpn:
+      - http/1.1
+      - h2
+      - h3
+    client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1EC\U0001F1E7 | @WhiteDNS | GB157|560KB/s|DNSOK|GPT⁺-GB"
+    network: xhttp
+    port: 8443
+    server: 172.64.155.209
+    tls: true
+    type: vless
+    udp: true
+    uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+    xhttp-opts:
+      mode: auto
+      path: /
+      x-padding-bytes: 100-1000
+    xudp: true
+    servername: sinavm2.soft10.ir
 dns:
   enable: true
   prefer-h3: false
