@@ -1,33 +1,31 @@
 proxies:
-  - client-fingerprint: firefox
+  - client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US442|4.1MB/s|DNSOK|GPT⁺-US"
+    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR85|4.2MB/s|DNSOK|GPT⁺-FR"
     network: ws
-    port: 2053
-    server: www.visa.com
+    port: 443
+    server: upload.plumstatic.com
     tls: true
     type: vless
     udp: true
-    uuid: 27b1488b-770e-41cf-806a-3d6ca6ab7189
+    uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
     ws-opts:
       headers:
-        Host: 126.twperfect.com
+        Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/64.0.3282.167 Safari/537.36
-      path: /vless-argo
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2560
+          Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/60.0.3112.113 Safari/537.36
+      path: /ws
     xudp: true
-    servername: 126.twperfect.com
+    servername: upload.plumstatic.com
   - alpn:
       - ''
     alterId: '0'
-    cipher: auto
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US469|543KB/s|DNSOK|GPT⁺-US"
+    cipher: none
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US525|867KB/s|DNSOK|GPT⁺-US"
     network: ws
     port: 8443
-    server: 162.159.140.245
+    server: 104.17.77.77
     skip-cert-verify: false
     tls: true
     type: vmess
@@ -39,6 +37,25 @@ proxies:
       path: /lMnsZUN4/
     xudp: true
     servername: v2ray1.dozapp.xyz
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US526|574KB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 443
+    server: res.plumstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/46.0.2490.86 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: res.plumstatic.com
 dns:
   enable: true
   prefer-h3: false
