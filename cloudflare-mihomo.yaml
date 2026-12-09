@@ -1,26 +1,28 @@
 proxies:
-  - client-fingerprint: chrome
+  - alpn:
+      - http/1.1
+    client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1EB\U0001F1F7 | @WhiteDNS | FR84|4.2MB/s|DNSOK|GPT⁺-FR"
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL328|4.4MB/s|DNSOK|GPT⁺-NL"
     network: ws
     port: 443
-    server: upload.plumstatic.com
+    server: crazy.nursatkurylys.kz
     tls: true
     type: vless
     udp: true
-    uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+    uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
     ws-opts:
       headers:
-        Host: ''
+        Host: crazy.nursatkurylys.kz
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/68.0.3440.106 Safari/537.36
-      path: /ws
+          Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/69.0.3497.100 Safari/537.36
+      path: /api/v4/f9853951e81cad0a
     xudp: true
-    servername: upload.plumstatic.com
+    servername: crazy.nursatkurylys.kz
   - client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US483|3.3MB/s|DNSOK|GPT⁺-US"
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US489|2.0MB/s|DNSOK|GPT⁺-US"
     network: ws
     port: 443
     server: res.plumstatic.com
@@ -32,29 +34,11 @@ proxies:
       headers:
         Host: ''
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/47.0.2526.106 Safari/537.36
+          Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/69.0.3497.100 Safari/537.36
       path: /ws
     xudp: true
     servername: res.plumstatic.com
-  - client-fingerprint: chrome
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP176|2.0MB/s|DNSOK|GPT⁺-JP"
-    network: ws
-    port: 443
-    server: oracle.585456.xyz
-    tls: true
-    type: vless
-    udp: true
-    uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
-    ws-opts:
-      headers:
-        Host: oracle.585456.xyz
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/60.0.3112.90 Safari/537.36
-      path: /oracle-ws
-    xudp: true
-    servername: oracle.585456.xyz
 dns:
   enable: true
   prefer-h3: false
