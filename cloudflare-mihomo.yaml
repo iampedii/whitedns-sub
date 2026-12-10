@@ -1,42 +1,24 @@
 proxies:
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE275|2.6MB/s|DNSOK|GPT⁺-DE"
+  - alpn:
+      - http/1.1
+    client-fingerprint: unsafe
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP181|662KB/s|DNSOK|GPT⁺-JP"
     network: ws
-    port: 2083
-    server: 104.17.145.145
+    port: 443
+    server: 188.114.98.0
     tls: true
     type: vless
     udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
     ws-opts:
       headers:
-        Host: site.check-looks.space
+        Host: oracle.585456.xyz
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/70.0.3538.102 Safari/537.36
-      path: /
+          Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/41.0.2272.101 Safari/537.36
+      path: /oracle-ws
     xudp: true
-    servername: site.check-looks.space
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE281|578KB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 188.114.99.137
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/70.0.3538.67 Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
+    servername: oracle.585456.xyz
 dns:
   enable: true
   prefer-h3: false
