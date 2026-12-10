@@ -1,207 +1,42 @@
 proxies:
-  - encryption: mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g
-    http-opts:
-      headers:
-        Host:
-          - chatgpt.com
-      path:
-        - /
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE424|8.4MB/s|DNSOK|GPT⁺-DE"
-    network: http
-    port: 25565
-    server: cdn.vsida.ir
-    type: vless
-    udp: true
-    uuid: 953e143f-0c6b-00ff-8b49-557259d7acb4
-    xudp: true
   - client-fingerprint: chrome
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE426|6.0MB/s|DNSOK|GPT⁺-GB"
+    encryption: none
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE275|2.6MB/s|DNSOK|GPT⁺-DE"
     network: ws
-    port: 443
-    server: 172.67.160.188
+    port: 2083
+    server: 104.17.145.145
     tls: true
     type: vless
     udp: true
-    uuid: 443b1e88-41fa-43bb-ff6c-982544254b74
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
     ws-opts:
       headers:
-        Host: wandering-river-cd33.mramezanian1375.workers.dev
+        Host: site.check-looks.space
         User-Agent: >-
-          Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_1) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
-      path: /87fab74555d6e093
-    xudp: true
-    servername: wandering-river-cd33.mramezanian1375.workers.dev
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL366|6.0MB/s|DNSOK|GPT⁺-NL"
-    network: ws
-    port: 2096
-    server: working.betti1.workers.dev
-    tls: true
-    type: vless
-    udp: true
-    uuid: c9dbf14a-cf9c-4faf-97ee-52fc460b3edc
-    ws-opts:
-      headers:
-        Host: working.betti1.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 8.0.0; ANE-LX3 Build/HUAWEIANE-LX3)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
-          Safari/537.36
+          Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/70.0.3538.102 Safari/537.36
       path: /
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2048
     xudp: true
-    servername: working.betti1.workers.dev
+    servername: site.check-looks.space
   - client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE430|5.0MB/s|DNSOK|GPT⁺-GB"
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE281|578KB/s|DNSOK|GPT⁺-DE"
     network: ws
-    port: 443
-    server: 104.16.4.103
-    tls: true
-    type: vless
-    udp: true
-    uuid: 86adcc37-9d3e-afaf-7229-0e9a8ba3b073
-    ws-opts:
-      headers:
-        Host: black-night-248c.samire.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/41.0.2272.101 Safari/537.36
-      path: /d89b78726bc16da6
-    xudp: true
-    servername: black-night-248c.samire.workers.dev
-  - client-fingerprint: chrome
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE431|4.9MB/s|DNSOK|GPT⁺-GB"
-    network: ws
-    port: 443
-    server: 104.21.14.228
-    tls: true
-    type: vless
-    udp: true
-    uuid: 443b1e88-41fa-43bb-ff6c-982544254b74
-    ws-opts:
-      headers:
-        Host: wandering-river-cd33.mramezanian1375.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
-      path: /87fab74555d6e093
-    xudp: true
-    servername: wandering-river-cd33.mramezanian1375.workers.dev
-  - client-fingerprint: chrome
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT374|2.7MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 8443
-    server: 104.25.99.169
-    tls: true
-    type: vless
-    udp: true
-    uuid: 3bbc98cb-46b1-4441-9d55-02a100000020
-    ws-opts:
-      headers:
-        Host: cf-smart-354.pnihastam7021.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Linux; Android 7.0; TRT-LX3 Build/HUAWEITRT-LX3)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
-          Safari/537.36
-      path: /sync
-    xudp: true
-    servername: cf-smart-354.pnihastam7021.workers.dev
-  - client-fingerprint: chrome
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE432|2.7MB/s|DNSOK|GPT⁺-GB"
-    network: ws
-    port: 443
-    server: wandering-river-cd33.mramezanian1375.workers.dev
-    tls: true
-    type: vless
-    udp: true
-    uuid: 443b1e88-41fa-43bb-ff6c-982544254b74
-    ws-opts:
-      headers:
-        Host: wandering-river-cd33.mramezanian1375.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/48.0.2564.116 Safari/537.36
-      path: /87fab74555d6e093
-    xudp: true
-    servername: wandering-river-cd33.mramezanian1375.workers.dev
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE434|2.4MB/s|DNSOK|GPT⁺-GB"
-    network: ws
-    port: 443
-    server: black-night-248c.samire.workers.dev
-    tls: true
-    type: vless
-    udp: true
-    uuid: 86adcc37-9d3e-afaf-7229-0e9a8ba3b073
-    ws-opts:
-      headers:
-        Host: black-night-248c.samire.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/55.0.2883.87 Safari/537.36
-      path: /d89b78726bc16da6
-    xudp: true
-    servername: black-night-248c.samire.workers.dev
-  - client-fingerprint: chrome
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP311|2.0MB/s|DNSOK|GPT⁺-JP"
-    network: ws
-    port: 443
-    server: oracle.585456.xyz
-    tls: true
-    type: vless
-    udp: true
-    uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
-    ws-opts:
-      headers:
-        Host: oracle.585456.xyz
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/54.0.2840.99 Safari/537.36
-      path: /oracle-ws
-    xudp: true
-    servername: oracle.585456.xyz
-  - client-fingerprint: chrome
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP314|2.0MB/s|DNSOK|GPT⁺-JP"
-    network: ws
-    port: 443
+    port: 2083
     server: 188.114.99.137
     tls: true
     type: vless
     udp: true
-    uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
     ws-opts:
       headers:
-        Host: oracle.585456.xyz
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/70.0.3538.102 Safari/537.36
-      path: /oracle-ws
-    xudp: true
-    servername: oracle.585456.xyz
-  - client-fingerprint: chrome
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US638|1.1MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 443
-    server: res.plumstatic.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-    ws-opts:
-      headers:
-        Host: ''
+        Host: site.check-looks.space
         User-Agent: >-
           Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/60.0.3112.90 Safari/537.36
-      path: /ws
+          like Gecko) Chrome/70.0.3538.67 Safari/537.36
+      path: /
     xudp: true
-    servername: res.plumstatic.com
+    servername: site.check-looks.space
 dns:
   enable: true
   prefer-h3: false
