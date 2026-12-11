@@ -1,65 +1,37 @@
 proxies:
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG108|2.6MB/s|DNSOK|GPT⁺-SG"
-    network: ws
-    port: 2096
-    server: 188.114.99.137
-    tls: true
+  - encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
+    http-opts:
+      headers:
+        Host:
+          - hubspot.com
+      path:
+        - /
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE184|8.0MB/s|DNSOK|GPT⁺-DE"
+    network: http
+    port: 22
+    server: hozix.ge.takrah.xyz
     type: vless
     udp: true
-    uuid: cb6f889c-bce3-40c8-a0a7-271c7fd1a80d
-    ws-opts:
-      headers:
-        Host: premium.sahanwickramasinghedev.me
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/57.0.2987.133 Safari/537.36
-      path: /
-    servername: premium.sahanwickramasinghedev.me
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG109|2.6MB/s|DNSOK|GPT⁺-SG"
-    network: ws
-    port: 8443
-    server: 104.17.70.206
-    tls: true
-    type: vless
-    udp: true
-    uuid: 72de9536-2e59-4574-beef-212601d11748
-    ws-opts:
-      headers:
-        Host: premium.sahanwickramasinghedev.me
-        User-Agent: >-
-          Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.3
-          (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
-      path: /
+    uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
     xudp: true
-    servername: premium.sahanwickramasinghedev.me
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG111|2.4MB/s|DNSOK|GPT⁺-SG"
+  - client-fingerprint: chrome
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP211|1.4MB/s|DNSOK|GPT⁺-JP"
     network: ws
-    port: 2096
-    server: 172.66.40.229
+    port: 443
+    server: 104.21.78.110
     tls: true
     type: vless
     udp: true
-    uuid: cb6f889c-bce3-40c8-a0a7-271c7fd1a80d
+    uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
     ws-opts:
       headers:
-        Host: premium.sahanwickramasinghedev.me
+        Host: oracle.585456.xyz
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/51.0.2704.106 Safari/537.36
-      path: /
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/49.0.2623.112 Safari/537.36
+      path: /oracle-ws
     xudp: true
-    servername: premium.sahanwickramasinghedev.me
+    servername: oracle.585456.xyz
 dns:
   enable: true
   prefer-h3: false
