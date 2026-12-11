@@ -1,8 +1,53 @@
 proxies:
+  - encryption: mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g
+    http-opts:
+      headers:
+        Host:
+          - chess.com
+      path:
+        - /
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE184|33.9MB/s|DNSOK|GPT⁺-DE"
+    network: http
+    port: 25565
+    server: cdn.vsida.ir
+    type: vless
+    udp: true
+    uuid: 77b55289-6a3d-00ff-8f67-ed831df0fad3
+    xudp: true
+  - encryption: mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g
+    http-opts:
+      headers:
+        Host:
+          - chatgpt.com
+      path:
+        - /
+    name: "\U0001F1EB\U0001F1EE | @WhiteDNS | FI45|16.9MB/s|DNSOK|GPT⁺-FI"
+    network: http
+    port: 25565
+    server: play.rivenbrook.com
+    type: vless
+    udp: true
+    uuid: 9df8abae-763c-00ff-90d1-1bb7955dbd9c
+    xudp: true
+  - encryption: mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g
+    http-opts:
+      headers:
+        Host:
+          - chess.com
+      path:
+        - /
+    name: "\U0001F1FA\U0001F1E6 | @WhiteDNS | UA2|10.7MB/s|DNSOK|GPT⁺-UA"
+    network: http
+    port: 25565
+    server: cdn.vsida.ir
+    type: vless
+    udp: true
+    uuid: 9df8abae-763c-000a-90d1-1bb7955dbd9c
+    xudp: true
   - alpn:
       - http/1.1
     client-fingerprint: chrome
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG144|2.6MB/s|DNSOK|GPT⁺-SG"
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG121|4.6MB/s|DNSOK|GPT⁺-SG"
     network: ws
     port: 2096
     server: 172.66.40.229
@@ -14,8 +59,8 @@ proxies:
       headers:
         Host: premium.sahanwickramasinghedev.me
         User-Agent: >-
-          Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko)
-          Chrome/12.0.742.100 Safari/534.30
+          Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/55.0.2883.87 Safari/537.36
       path: /
     xudp: true
     servername: premium.sahanwickramasinghedev.me
@@ -23,7 +68,7 @@ proxies:
       - http/1.1
     client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG148|2.3MB/s|DNSOK|GPT⁺-SG"
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG122|4.5MB/s|DNSOK|GPT⁺-SG"
     network: ws
     port: 8443
     server: 104.17.70.206
@@ -35,88 +80,11 @@ proxies:
       headers:
         Host: premium.sahanwickramasinghedev.me
         User-Agent: >-
-          Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3
-          (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/62.0.3202.89 Safari/537.36
       path: /
     xudp: true
     servername: premium.sahanwickramasinghedev.me
-  - alpn:
-      - http/1.1
-    client-fingerprint: unsafe
-    encryption: mlkem768x25519plus.native.0rtt.BgtF_DA7ib6acRDhahgcWsFmERWGlSvmGfXr6STzqQg
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE227|2.2MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 443
-    server: 188.114.98.0
-    tls: true
-    type: vless
-    udp: true
-    uuid: a44962fc-2ff3-43a8-b91c-ef9e24043c86
-    ws-opts:
-      headers:
-        Host: d3w.ircloud.space
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/69.0.3497.100 Safari/537.36
-      path: /wss
-    xudp: true
-    servername: d3w.ircloud.space
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE228|1.7MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 172.67.74.177
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/60.0.3112.90 Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE229|1.7MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 162.159.152.118
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/63.0.3239.84 Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
-  - client-fingerprint: chrome
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE230|1.1MB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 104.17.3.81
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/45.0.2454.85 Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
 dns:
   enable: true
   prefer-h3: false
