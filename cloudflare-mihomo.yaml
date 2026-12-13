@@ -1,9 +1,24 @@
 proxies:
+  - encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
+    http-opts:
+      headers:
+        Host:
+          - hubspot.com
+      path:
+        - /
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE189|3.2MB/s|DNSOK|GPT⁺-DE"
+    network: http
+    port: 22
+    server: hozix.ge.takrah.xyz
+    type: vless
+    udp: true
+    uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
+    xudp: true
   - client-fingerprint: chrome
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT224|3.4MB/s|DNSOK|GPT⁺-US"
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US423|1.4MB/s|DNSOK|GPT⁺"
     network: ws
     port: 443
-    server: 104.16.117.43
+    server: 104.16.79.73
     tls: true
     type: vless
     udp: true
@@ -12,49 +27,11 @@ proxies:
       headers:
         Host: jkafhkak.jy.edus.lovie.me
         User-Agent: >-
-          Mozilla/5.0 (Windows; U; Windows NT 6.1; de-DE) AppleWebKit/534.17
-          (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/70.0.3538.67 Safari/537.36
       path: /pg/lzy1258-5675ea7a3f631ef6
     xudp: true
     servername: jkafhkak.jy.edus.lovie.me
-  - client-fingerprint: chrome
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT225|3.4MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 8443
-    server: 104.25.99.169
-    tls: true
-    type: vless
-    udp: true
-    uuid: 3bbc98cb-46b1-4441-9d55-02a100000020
-    ws-opts:
-      headers:
-        Host: cf-smart-354.pnihastam7021.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/36.0.1985.125 Safari/537.36
-      path: /sync
-    xudp: true
-    servername: cf-smart-354.pnihastam7021.workers.dev
-  - alpn:
-      - http/1.1
-    client-fingerprint: unsafe
-    name: "\U0001F1EE\U0001F1F9 | @WhiteDNS | IT226|2.6MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 443
-    server: 188.114.98.0
-    tls: true
-    type: vless
-    udp: true
-    uuid: 3bbc98cb-46b1-4441-9d55-02a100000020
-    ws-opts:
-      headers:
-        Host: cf-smart-354.pnihastam7021.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/70.0.3538.67 Safari/537.36
-      path: /sync
-    xudp: true
-    servername: cf-smart-354.pnihastam7021.workers.dev
 dns:
   enable: true
   prefer-h3: false
