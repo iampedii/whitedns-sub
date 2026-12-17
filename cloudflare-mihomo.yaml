@@ -1,42 +1,25 @@
 proxies:
   - alpn:
       - http/1.1
-    client-fingerprint: unsafe
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US865|2.8MB/s|DNSOK|GPT⁺-US"
+    client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL262|6.6MB/s|DNSOK|GPT⁺-NL"
     network: ws
-    port: 443
-    server: 188.114.98.0
+    port: 2096
+    server: 104.19.222.91
     tls: true
     type: vless
     udp: true
-    uuid: 3bbc98cb-46b1-4441-9d55-02a100000020
+    uuid: b1092c37-4b88-4659-a8a1-9fe996f0f304
     ws-opts:
       headers:
-        Host: cf-smart-354.pnihastam7021.workers.dev
+        Host: c1.arvnovin.cv
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/67.0.3396.99 Safari/537.36
-      path: /sync
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/59.0.3071.115 Safari/537.36
+      path: /assets/v2/sync
     xudp: true
-    servername: cf-smart-354.pnihastam7021.workers.dev
-  - client-fingerprint: chrome
-    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US870|2.6MB/s|DNSOK|GPT⁺-US"
-    network: ws
-    port: 8443
-    server: 104.25.99.169
-    tls: true
-    type: vless
-    udp: true
-    uuid: 3bbc98cb-46b1-4441-9d55-02a100000020
-    ws-opts:
-      headers:
-        Host: cf-smart-354.pnihastam7021.workers.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/53.0.2785.143 Safari/537.36
-      path: /sync
-    xudp: true
-    servername: cf-smart-354.pnihastam7021.workers.dev
+    servername: c1.arvnovin.cv
 dns:
   enable: true
   prefer-h3: false
