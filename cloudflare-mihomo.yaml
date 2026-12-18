@@ -1,37 +1,42 @@
 proxies:
   - client-fingerprint: chrome
-    name: "\U0001F1F1\U0001F1FA | @WhiteDNS | LU5|37.9MB/s|DNSOK|GPT⁺-CH"
+    encryption: none
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE343|4.0MB/s|DNSOK|GPT⁺-DE"
     network: ws
-    port: 443
-    server: 172.67.159.162
+    port: 2083
+    server: 104.24.9.103
     tls: true
     type: vless
     udp: true
-    uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
     ws-opts:
       headers:
-        Host: abibas.nl.eu.org
+        Host: site.check-looks.space
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/41.0.2272.101 Safari/537.36
-      path: /l33tLhx0SFASG4l9FERJ1g
+          Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3
+          (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+      path: /
     xudp: true
-    servername: abibas.nl.eu.org
-  - encryption: mlkem768x25519plus.native.0rtt._P1d7IoOnm7JLiUwa7S0EfkyJYmEd0ErTfB_Hfp5bQg
-    http-opts:
-      headers:
-        Host:
-          - render.com
-      path:
-        - /
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE329|28.9MB/s|DNSOK|GPT⁺-DE"
-    network: http
-    port: 22
-    server: det.asasin1.ir
+    servername: site.check-looks.space
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE345|3.1MB/s|DNSOK|GPT⁺-DE"
+    network: ws
+    port: 2083
+    server: 188.114.97.6
+    tls: true
     type: vless
     udp: true
-    uuid: 3037f8e4-c7d2-4649-ac94-1811e43495e0
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    ws-opts:
+      headers:
+        Host: site.check-looks.space
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/55.0.2883.87 Safari/537.36
+      path: /
     xudp: true
+    servername: site.check-looks.space
 dns:
   enable: true
   prefer-h3: false
