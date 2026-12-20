@@ -1,25 +1,26 @@
 proxies:
   - client-fingerprint: chrome
-    name: "\U0001F1F1\U0001F1FA | @WhiteDNS | LU9|32.6MB/s|DNSOK|GPT⁺-CH"
+    encryption: none
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE443|21.7MB/s|DNSOK|GPT⁺-DE"
     network: ws
-    port: 443
-    server: 188.114.98.0
+    port: 2083
+    server: 188.114.97.6
     tls: true
     type: vless
     udp: true
-    uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
     ws-opts:
       headers:
-        Host: abibas.nl.eu.org
+        Host: site.check-looks.space
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/51.0.2704.106 Safari/537.36
-      path: /l33tLhx0SFASG4l9FERJ1g
+          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/66.0.3359.181 Safari/537.36
+      path: /
     xudp: true
-    servername: abibas.nl.eu.org
+    servername: site.check-looks.space
   - client-fingerprint: qq
     encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE408|19.7MB/s|DNSOK|GPT⁺-DE"
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE454|5.8MB/s|DNSOK|GPT⁺-DE"
     network: ws
     port: 2083
     server: 188.114.99.137
@@ -31,31 +32,11 @@ proxies:
       headers:
         Host: site.check-looks.space
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/35.0.1916.153 Safari/537.36
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/49.0.2623.112 Safari/537.36
       path: /
     xudp: true
     servername: site.check-looks.space
-  - alpn:
-      - http/1.1
-    client-fingerprint: android
-    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP231|900KB/s|DNSOK|GPT⁺-JP"
-    network: ws
-    port: 443
-    server: 188.114.97.6
-    tls: true
-    type: vless
-    udp: true
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    ws-opts:
-      headers:
-        Host: jp3.yohototo.top
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/46.0.2490.80 Safari/537.36
-      path: /tyxyws
-    xudp: true
-    servername: jp3.yohototo.top
 dns:
   enable: true
   prefer-h3: false
