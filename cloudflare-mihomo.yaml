@@ -1,26 +1,7 @@
 proxies:
-  - client-fingerprint: qq
-    encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE466|935KB/s|DNSOK|GPT⁺-DE"
-    network: ws
-    port: 2083
-    server: 188.114.99.137
-    tls: true
-    type: vless
-    udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    ws-opts:
-      headers:
-        Host: site.check-looks.space
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/58.0.3029.110 Safari/537.36
-      path: /
-    xudp: true
-    servername: site.check-looks.space
   - client-fingerprint: chrome
     encryption: none
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE467|923KB/s|DNSOK|GPT⁺-DE"
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE552|20.6MB/s|DNSOK|GPT⁺-DE"
     network: ws
     port: 2083
     server: 188.114.97.6
@@ -32,12 +13,182 @@ proxies:
       headers:
         Host: site.check-looks.space
         User-Agent: >-
-          Mozilla/5.0 (Linux; Android 5.1; HUAWEI CUN-L22 Build/HUAWEICUN-L22;
-          wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0
-          Chrome/62.0.3202.84 Mobile Safari/537.36
+          Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
+          Safari/537.36
       path: /
     xudp: true
     servername: site.check-looks.space
+  - client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE554|19.9MB/s|DNSOK|GPT⁺-DE"
+    network: ws
+    port: 443
+    server: cloudflare.dev
+    tls: true
+    type: vless
+    udp: true
+    uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
+    ws-opts:
+      headers:
+        Host: xtdp.akaram-5624-cba.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
+          Safari/537.36
+      path: /sync
+    xudp: true
+    servername: xtdp.akaram-5624-cba.workers.dev
+  - alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    name: "\U0001F1F3\U0001F1F1 | @WhiteDNS | NL336|5.8MB/s|DNSOK|GPT⁺-NL"
+    network: ws
+    port: 2096
+    server: 188.114.96.152
+    tls: true
+    type: vless
+    udp: true
+    uuid: e5d9f0b4-bdff-4eb5-b704-57f5c7d22261
+    ws-opts:
+      headers:
+        Host: c1.arvnovin.cv
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 6.0; CAM-L21 Build/HUAWEICAM-L21; wv)
+          AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/62.0.3202.84
+          Mobile Safari/537.36
+      path: /assets/v2/sync
+    xudp: true
+    servername: c1.arvnovin.cv
+  - client-fingerprint: qq
+    encryption: none
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE566|5.6MB/s|DNSOK|GPT⁺-DE"
+    network: ws
+    port: 2083
+    server: 188.114.99.137
+    tls: true
+    type: vless
+    udp: true
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    ws-opts:
+      headers:
+        Host: site.check-looks.space
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/57.0.2987.133 Safari/537.36
+      path: /
+    xudp: true
+    servername: site.check-looks.space
+  - client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE567|5.3MB/s|DNSOK|GPT⁺-DE"
+    network: ws
+    port: 443
+    server: tether.dev
+    tls: true
+    type: vless
+    udp: true
+    uuid: dd2525ab-e5b7-58c4-a9b4-511100000000
+    ws-opts:
+      headers:
+        Host: xtdp.akaram-5624-cba.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/57.0.2987.133 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: xtdp.akaram-5624-cba.workers.dev
+  - alpn:
+      - http/1.1
+    client-fingerprint: unsafe
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US1893|3.5MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 443
+    server: 188.114.98.0
+    tls: true
+    type: vless
+    udp: true
+    uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+    ws-opts:
+      headers:
+        Host: flow-turbo-727.deloy10120.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/68.0.3440.75 Safari/537.36
+      path: /
+    xudp: true
+    servername: flow-turbo-727.deloy10120.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US1911|2.7MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 443
+    server: a2c.ir
+    tls: true
+    type: vless
+    udp: true
+    uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+    ws-opts:
+      headers:
+        Host: flow-turbo-727.deloy10120.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_1) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: flow-turbo-727.deloy10120.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US1912|2.7MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 443
+    server: 172.67.144.53
+    tls: true
+    type: vless
+    udp: true
+    uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+    ws-opts:
+      headers:
+        Host: flow-turbo-727.deloy10120.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/50.0.2661.94 Safari/537.36
+      path: /sync
+    xudp: true
+    servername: flow-turbo-727.deloy10120.workers.dev
+  - client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE571|2.5MB/s|DNSOK|GPT⁺-DE"
+    network: ws
+    port: 443
+    server: 104.21.13.229
+    tls: true
+    type: vless
+    udp: true
+    uuid: 5f11c240-89df-494c-9c81-8b619023bb58
+    ws-opts:
+      headers:
+        Host: 789156.xyz
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/70.0.3538.67 Safari/537.36
+      path: /
+    xudp: true
+    servername: 789156.xyz
+  - client-fingerprint: chrome
+    name: "\U0001F1FA\U0001F1F8 | @WhiteDNS | US1945|1.8MB/s|DNSOK|GPT⁺-US"
+    network: ws
+    port: 443
+    server: 104.21.57.86
+    tls: true
+    type: vless
+    udp: true
+    uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+    ws-opts:
+      headers:
+        Host: flow-turbo-727.deloy10120.workers.dev
+        User-Agent: >-
+          Mozilla/5.0 (Linux; Android 7.1.1; CPH1723 Build/N6F26Q)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile
+          Safari/537.36
+      path: /
+    xudp: true
+    servername: flow-turbo-727.deloy10120.workers.dev
 dns:
   enable: true
   prefer-h3: false
