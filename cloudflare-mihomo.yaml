@@ -1,25 +1,22 @@
 proxies:
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG188|1.7MB/s|DNSOK|GPT⁺-SG"
+  - client-fingerprint: chrome
+    name: "\U0001F1EF\U0001F1F5 | @WhiteDNS | JP204|616KB/s|DNSOK|GPT⁺-JP"
     network: ws
-    port: 8443
-    server: 104.17.70.206
+    port: 443
+    server: 172.67.156.147
     tls: true
     type: vless
     udp: true
-    uuid: bb92a111-892e-48a9-ab64-18e263edd643
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
     ws-opts:
       headers:
-        Host: freenettunneling.sahanwickraramasinghe.tech
+        Host: jp3.yohototo.top
         User-Agent: >-
-          Mozilla/5.0 (Linux; Android 4.4.2; SM-G7102 Build/KOT49H)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile
-          Safari/537.36
-      path: /
+          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/67.0.3396.99 Safari/537.36
+      path: /tyxyws
     xudp: true
-    servername: freenettunneling.sahanwickraramasinghe.tech
+    servername: jp3.yohototo.top
 dns:
   enable: true
   prefer-h3: false
