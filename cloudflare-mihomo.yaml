@@ -1,22 +1,42 @@
 proxies:
-  - client-fingerprint: edge
-    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE592|3.7MB/s|DNSOK|GPT⁺-DE"
+  - client-fingerprint: chrome
+    name: "\U0001F1F1\U0001F1FA | @WhiteDNS | LU8|13.2MB/s|DNSOK|GPT⁺-CH"
     network: ws
-    port: 2083
+    port: 443
     server: 188.114.99.137
     tls: true
     type: vless
     udp: true
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
     ws-opts:
       headers:
-        Host: site.check-looks.space
+        Host: abibas.nl.eu.org
         User-Agent: >-
           Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/67.0.3396.87 Safari/537.36
+          like Gecko) Chrome/64.0.3282.167 Safari/537.36
+      path: /l33tLhx0SFASG4l9FERJ1g
+    xudp: true
+    servername: abibas.nl.eu.org
+  - alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG190|2.5MB/s|DNSOK|GPT⁺-SG"
+    network: ws
+    port: 2096
+    server: 172.66.40.229
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+    ws-opts:
+      headers:
+        Host: freenettunneling.sahanwickraramasinghe.tech
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/55.0.2883.87 Safari/537.36
       path: /
     xudp: true
-    servername: site.check-looks.space
+    servername: freenettunneling.sahanwickraramasinghe.tech
 dns:
   enable: true
   prefer-h3: false
