@@ -1,42 +1,60 @@
 proxies:
-  - client-fingerprint: '360'
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG216|2.6MB/s|DNSOK|GPT⁺-SG"
-    network: ws
-    port: 8443
-    server: 104.17.70.206
-    tls: true
-    type: vless
-    udp: true
-    uuid: bb92a111-892e-48a9-ab64-18e263edd643
-    ws-opts:
-      headers:
-        Host: freenettunneling.sahanwickraramasinghe.tech
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/58.0.3029.81 Safari/537.36
-      path: /
-    xudp: true
-    servername: freenettunneling.sahanwickraramasinghe.tech
   - alpn:
       - http/1.1
     client-fingerprint: chrome
-    name: "\U0001F1F8\U0001F1EC | @WhiteDNS | SG235|1.4MB/s|DNSOK|GPT⁺-SG"
+    name: "\U0001F1F1\U0001F1FA | @WhiteDNS | LU9|6.5MB/s|DNSOK|GPT⁺-CH"
     network: ws
-    port: 2096
-    server: 172.66.40.229
+    port: 443
+    server: 188.114.99.0
     tls: true
     type: vless
     udp: true
-    uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+    uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
     ws-opts:
       headers:
-        Host: freenettunneling.sahanwickraramasinghe.tech
+        Host: abibas.nl.eu.org
         User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/51.0.2704.103 Safari/537.36
-      path: /
+          Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/60.0.3112.90 Safari/537.36
+      path: /l33tLhx0SFASG4l9FERJ1g
     xudp: true
-    servername: freenettunneling.sahanwickraramasinghe.tech
+    servername: abibas.nl.eu.org
+  - client-fingerprint: chrome
+    name: "\U0001F1F1\U0001F1FA | @WhiteDNS | LU10|5.4MB/s|DNSOK|GPT⁺-CH"
+    network: ws
+    port: 443
+    server: 188.114.98.0
+    tls: true
+    type: vless
+    udp: true
+    uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+    ws-opts:
+      headers:
+        Host: abibas.nl.eu.org
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/60.0.3112.90 Safari/537.36
+      path: /l33tLhx0SFASG4l9FERJ1g
+    xudp: true
+    servername: abibas.nl.eu.org
+  - client-fingerprint: chrome
+    name: "\U0001F1F1\U0001F1FA | @WhiteDNS | LU11|3.8MB/s|DNSOK|GPT⁺"
+    network: ws
+    port: 443
+    server: 188.114.99.137
+    tls: true
+    type: vless
+    udp: true
+    uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+    ws-opts:
+      headers:
+        Host: abibas.nl.eu.org
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/41.0.2272.76 Safari/537.36
+      path: /l33tLhx0SFASG4l9FERJ1g
+    xudp: true
+    servername: abibas.nl.eu.org
 dns:
   enable: true
   prefer-h3: false
