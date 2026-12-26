@@ -1,9 +1,11 @@
 proxies:
-  - client-fingerprint: chrome
-    name: "\U0001F1F1\U0001F1FA | @WhiteDNS | LU10|5.0MB/s|DNSOK|GPT⁺-CH"
+  - alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    name: "\U0001F1F1\U0001F1FA | @WhiteDNS | LU11|17.0MB/s|DNSOK|GPT⁺-CH"
     network: ws
     port: 443
-    server: 188.114.99.137
+    server: 188.114.99.0
     tls: true
     type: vless
     udp: true
@@ -12,9 +14,83 @@ proxies:
       headers:
         Host: abibas.nl.eu.org
         User-Agent: >-
-          Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
-          Safari/537.36
+          Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/61.0.3163.100 Safari/537.36
+      path: /l33tLhx0SFASG4l9FERJ1g
+    xudp: true
+    servername: abibas.nl.eu.org
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE702|2.8MB/s|DNSOK|GPT⁺-DE"
+    network: ws
+    port: 2083
+    server: 188.114.97.6
+    tls: true
+    type: vless
+    udp: true
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    ws-opts:
+      headers:
+        Host: site.check-looks.space
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/49.0.2623.112 Safari/537.36
+      path: /
+    xudp: true
+    servername: site.check-looks.space
+  - client-fingerprint: qq
+    encryption: none
+    name: "\U0001F1E9\U0001F1EA | @WhiteDNS | DE715|2.5MB/s|DNSOK|GPT⁺-DE"
+    network: ws
+    port: 2083
+    server: 188.114.99.137
+    tls: true
+    type: vless
+    udp: true
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    ws-opts:
+      headers:
+        Host: site.check-looks.space
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/68.0.3440.1805 Safari/537.36 MVisionPlayer/1.0.0.0
+      path: /
+    xudp: true
+    servername: site.check-looks.space
+  - client-fingerprint: chrome
+    name: "\U0001F1F1\U0001F1FA | @WhiteDNS | LU13|2.5MB/s|DNSOK|GPT⁺-CH"
+    network: ws
+    port: 443
+    server: 188.114.98.0
+    tls: true
+    type: vless
+    udp: true
+    uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+    ws-opts:
+      headers:
+        Host: abibas.nl.eu.org
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/70.0.3538.102 Safari/537.36
+      path: /l33tLhx0SFASG4l9FERJ1g
+    xudp: true
+    servername: abibas.nl.eu.org
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1F1\U0001F1FA | @WhiteDNS | LU14|2.4MB/s|DNSOK|GPT⁺-CH"
+    network: ws
+    port: 443
+    server: 172.67.159.162
+    tls: true
+    type: vless
+    udp: true
+    uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+    ws-opts:
+      headers:
+        Host: abibas.nl.eu.org
+        User-Agent: >-
+          Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/44.0.2403.157 Safari/537.36
       path: /l33tLhx0SFASG4l9FERJ1g
     xudp: true
     servername: abibas.nl.eu.org
